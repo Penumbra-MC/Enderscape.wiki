@@ -1,5 +1,7 @@
 <img src="https://i.imgur.com/7oasYA5.png" width="25%">
 
+#
+
 Drifters are passive mobs unique to Celestial Groves. They can be bounced on, and are the source of Drift Jelly.
 
 ## Behavior
