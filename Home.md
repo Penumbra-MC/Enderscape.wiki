@@ -1,7 +1,6 @@
 <div align="center">
-  <h3>Welcome to the...</h3>
   <img src="https://i.imgur.com/qxDeTaw.png" width="60%">
-  <h3>... Wiki!</h3>
+  <h3>Welcome to the Enderscape Wiki!</h3>
 </div>
 
 #
