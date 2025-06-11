@@ -1,9 +1,18 @@
 # Biomes
 - [Celestial Grove](https://github.com/they-made-enderscape/enderscape/wiki/Celestial-Grove)
 - [Corrupt Barrens](https://github.com/they-made-enderscape/enderscape/wiki/Corrupt-Barrens)
-- [Magnia Crags](https://github.com/they-made-enderscape/enderscape/wiki/Magnia-Crags)
-- [Veiled Woodlands](https://github.com/they-made-enderscape/enderscape/wiki/Veiled-Woodlands)
+- [Magnia Crags](https://github.com/they-made-enderscape/enderscape/wiki/Magnia-Crags) ⚠️
+- [Veiled Woodlands](https://github.com/they-made-enderscape/enderscape/wiki/Veiled-Woodlands) ⚠️
 # Mobs
 - [Drifter](https://github.com/they-made-enderscape/enderscape/wiki/Drifter)
 - [Rubblemite](https://github.com/they-made-enderscape/enderscape/wiki/Rubblemite)
-- [Rustle](https://github.com/they-made-enderscape/enderscape/wiki/Rustle)
+- [Rustle](https://github.com/they-made-enderscape/enderscape/wiki/Rustle) ⚠️
+# Items
+#### Tools
+- [Drift Leggings](https://github.com/they-made-enderscape/enderscape/wiki/Drift-Leggings) ⚠️
+- [Magnia Attractor](https://github.com/they-made-enderscape/enderscape/wiki/Magnia-Attractor) ⚠️
+- [Mirror](https://github.com/they-made-enderscape/enderscape/wiki/Mirror) ⚠️
+- [Rubble Shield](https://github.com/they-made-enderscape/enderscape/wiki/Rubble-Shield) ⚠️
+# Miscellaneous
+- [Advancements](https://github.com/they-made-enderscape/enderscape/wiki/Advancements) ⚠️
+- [Enchantments](https://github.com/they-made-enderscape/enderscape/wiki/Enchantments) ⚠️
