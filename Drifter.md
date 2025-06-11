@@ -2,7 +2,7 @@
 
 #
 
-Drifters are passive mobs unique to Celestial Groves. They can be bounced on, and are the source of Drift Jelly.
+Drifters are passive mobs unique to [Celestial Groves](https://github.com/they-made-enderscape/enderscape/wiki/Celestial-Grove). They can be bounced on, and are the source of Drift Jelly.
 
 ## Behavior
 
