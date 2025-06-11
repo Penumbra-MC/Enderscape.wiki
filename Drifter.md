@@ -42,3 +42,4 @@ Drifters follow players holding Chorus Fruit or Flanger Berries. When bred, a Dr
 - During development, it was stated that if Driftlets were able to be bounced on, it would kill them instantly.
 - The Drifter's design originated from an accident while modelling a Jellyfish, causing the "arms" instead resemble a torso.
 - The top texture of the Drifter's bell remained unfinished for several versions.
+- The "voice" of Drifters was made with Roland Sound Canvas VA, a virtual instrument that emulates the Roland SC-8820 sound module.
