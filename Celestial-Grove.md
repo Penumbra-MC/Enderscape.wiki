@@ -11,7 +11,7 @@
 
 ## Description
 
-Celestial Groves are lush biomes that appear throughout the End, and the home of [Drifters](https://github.com/they-made-enderscape/enderscape/wiki/Drifter/). They are the rarest of all biomes, but are often sighted near [Veiled Woodlands](https://github.com/they-made-enderscape/enderscape/wiki/Veiled_Woodlands/). They have slightly denser fog than the End Highlands, and the nebulae and stars in their skies are tinted orange. 
+Celestial Groves are lush biomes that appear throughout the End, and the home of [Drifters](https://github.com/they-made-enderscape/enderscape/wiki/Drifter/). They are the rarest of all biomes, but are often sighted near [Veiled Woodlands](https://github.com/they-made-enderscape/enderscape/wiki/Veiled-Woodlands/). They have slightly denser fog than the End Highlands, and the nebulae and stars in their skies are tinted orange. 
 
 Drifters spawn throughout the Celestial Groves in groups of 3-6. Endermen appear at normal rates.
 
