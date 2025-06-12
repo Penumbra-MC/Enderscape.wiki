@@ -25,7 +25,8 @@ End Cities, End Gateways, and Large End Gateways can generate in this biome.
 
 | Mob       | Spawn Weight | Group Size |
 |-----------|--------------|------------|
-| Enderman  | 10⁄10        | 4–4        |
+| Enderman  | 10⁄14        | 4–4        |
+| Rubblemite| 4⁄14         | 2–3        |
 
 ## Music
 
