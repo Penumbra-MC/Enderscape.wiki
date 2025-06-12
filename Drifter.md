@@ -16,7 +16,7 @@ When the tentacles of a Drifter are covered in a teal substance and the Drifter 
 
 Drifters naturally begin leaking jelly after 15-20 minutes. When another 15-20 minutes pass, they will stop leaking jelly.
 
-Drifters are intimidated by Rubblemites and Slimes, and will run away from them until they're at least 8 blocks away. When hurt, a Drifter will continuously run from its attacker until it is at least 12 blocks away.
+Drifters are intimidated by [Rubblemites](https://github.com/they-made-enderscape/enderscape/wiki/Rubblemite) and Slimes, and will run away from them until they're at least 8 blocks away. When hurt, a Drifter will continuously run from its attacker until it is at least 12 blocks away.
 
 ### Roaming
 
