@@ -4,6 +4,12 @@
 
 Drifters are passive mobs unique to [Celestial Groves](https://github.com/they-made-enderscape/enderscape/wiki/Celestial-Grove). They can be bounced on, and are the source of Drift Jelly.
 
+## Drops
+
+### On Death
+
+Drifters drop 1-3 XP when killed by a Player or tamed Wolf.
+
 ## Behavior
 
 When the tentacles of a Drifter are covered in a teal substance and the Drifter is emitting particles, that means it's leaking jelly. Drift Jelly can be harvested from Drifters that are leaking jelly with a Glass Bottle.
