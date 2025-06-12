@@ -28,7 +28,7 @@ Mobs gliding with Elytra gain 50% more horizontal speed and 33% more bounce heig
 
 Driftlets cannot be bounced on. 
 
-## Breeding
+### Breeding
 
 Drifters follow players holding Chorus Fruit or Flanger Berries. When bred, a Driftlet is created, and both parents begin leaking jelly.
 
