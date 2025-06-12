@@ -1,4 +1,15 @@
-<img src="https://i.imgur.com/7oasYA5.png" width="25%">
+<table>
+  <tr>
+    <td align="center" style="padding-right:10px; width:49%;">
+      <img src="https://i.imgur.com/7oasYA5.png" width="300"><br>
+      <small>Drifter</small>
+    </td>
+    <td align="center" style="width:49%;">
+      <img src="https://i.imgur.com/sRNVpSA.png" width="150"><br>
+      <small>Driftlet</small>
+    </td>
+  </tr>
+</table>
 
 #
 
@@ -47,7 +58,45 @@ Drifters follow players holding Chorus Fruit or Flanger Berries. When bred, a Dr
 ## Trivia
 - An experimental feature once had Drifters' faces change expression depending on external factors, such as health and happiness.
 - Drift Jelly was originally pink, later changed to teal in order to contrast Drifter tendrils.
+- Drifters were originally intended to have pink, yellow, and teal color variations.
 - During development, it was stated that if Driftlets were able to be bounced on, it would kill them instantly.
-- The Drifter's design originated from an accident while modelling a Jellyfish, causing the "arms" instead resemble a torso.
+- The Drifter's design originated from an accident while modelling a Jellyfish, causing the "arms" to instead resemble a torso.
 - The top texture of the Drifter's bell remained unfinished for several versions.
 - The "voice" of Drifters was made with Roland Sound Canvas VA, a virtual instrument that emulates the Roland SC-8820 sound module.
+
+## Gallery
+
+#### Screenshots
+
+<table>
+  <tr>
+    <td align="center" style="padding-right:10px; width:49%;">
+      <img src="https://i.imgur.com/xaPDB3p.png" width="1280px"><br>
+      <small>A Drifter in a Celestial Grove</small>
+    </td>
+    <td align="center" style="padding-right:10px; width:49%;">
+      <img src="https://i.imgur.com/GXXMmf4.png" width="1280px"><br>
+      <small>Multiple Drifters floating together</small>
+    </td>
+  </tr>
+</table>
+
+#### Development
+
+<table>
+  <tr>
+    <td align="center" style="padding-right:10px; width:49%;">
+      <img src="https://i.imgur.com/oigtNiD.png" height="300"><br>
+      <small>Modelling Error (March 2021) </small>
+    </td>
+    <td align="center" style="padding-right:10px; width:49%;">
+      <img src="https://i.imgur.com/pLrDxCh.png" height="300"><br>
+      <small>Initial "Jellydrift" Concept (March 2021) </small>
+    </td>
+    <td align="center" style="padding-right:10px; width:49%;">
+      <img src="https://i.imgur.com/hhZzPLU.png" height="300"><br>
+      <small>Drifter Artwork (June 2022)</small>
+    </td>
+  </tr>
+</table>
+
