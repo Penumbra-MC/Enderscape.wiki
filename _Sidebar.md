@@ -3,6 +3,9 @@
 - [Corrupt Barrens](https://github.com/they-made-enderscape/enderscape/wiki/Corrupt-Barrens)
 - [Magnia Crags](https://github.com/they-made-enderscape/enderscape/wiki/Magnia-Crags)
 - [Veiled Woodlands](https://github.com/they-made-enderscape/enderscape/wiki/Veiled-Woodlands)
+# Structures
+- [End City](https://github.com/they-made-enderscape/enderscape/wiki/End-City) ⚠️
+- [Mirestone Ruins](https://github.com/they-made-enderscape/enderscape/wiki/Mirestone-Ruins) ⚠️
 # Mobs
 - [Drifter](https://github.com/they-made-enderscape/enderscape/wiki/Drifter)
 - [Rubblemite](https://github.com/they-made-enderscape/enderscape/wiki/Rubblemite)
