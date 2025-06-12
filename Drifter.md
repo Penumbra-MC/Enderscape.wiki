@@ -10,11 +10,13 @@ When the tentacles of a Drifter are covered in a teal substance and the Drifter 
 
 Drifters naturally begin leaking jelly after 15-20 minutes. When another 15-20 minutes pass, they will stop leaking jelly.
 
+Drifters are intimidated by Rubblemites and Slimes, and will run away from them until they're at least 8 blocks away. When hurt, a Drifter will continuously run from its attacker until it is at least 12 blocks away.
+
 ### Roaming
 
 Drifters aimlessly roam around in the air, occasionally singing. When they touch the ground, they immediately bounce back into the air.
 
-Every 30-60 seconds, drifters search for nearby Flanger Berry blocks. If one is found, it becomes the "home" position for that drifter and other drifters nearby, resetting their cooldowns. If a Drifter wanders too far away from home, it will hastily wander back.
+Every 30-60 seconds, Drifters search for nearby Flanger Berry blocks. If one is found, it becomes the "home" position for that Drifter and other Drifters nearby, resetting their cooldowns. If a Drifter wanders too far away from home, it will hastily wander back.
 
 Their wandering behavior leads to them to hovering around in specific areas for long periods, as well as occasional migration in groups. 
 
