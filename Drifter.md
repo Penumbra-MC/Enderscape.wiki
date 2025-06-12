@@ -30,7 +30,7 @@ Driftlets cannot be bounced on.
 
 ### Breeding
 
-Drifters follow players holding Chorus Fruit or Flanger Berries. When bred, a Driftlet is created, and both parents begin leaking jelly.
+Drifters follow players holding Chorus Fruit or Flanger Berries. When bred, a Driftlet is created, and both parents begin leaking jelly. They cannot breed for five minutes afterwards. 
 
 ## Advancements
 
