@@ -11,7 +11,7 @@
 
 ## Description
 
-End Cities, once a symbol of unity, now lay abandoned throughout the End. They are tall, towering structures, with branching stairways, arenas, and abandoned homes. Much of the loot is obtained through End Vaults, unlocked by fighting through waves of Endermites and Rubblemites from End Trial Spawners. End Vaults within End ships contain Elytra.
+Once a symbol of unity, End Cities now lay abandoned throughout the End. They are tall, towering structures, with branching stairways, arenas, and abandoned homes. Much of the loot is obtained through End Vaults, unlocked by fighting through waves of Endermites and Rubblemites from End Trial Spawners. End Vaults within End ships contain Elytra.
 
 End Cities generate at world surface in End Highlands, End Midlands, Magnia Crags, Veiled Woodlands, and Celestial Groves, at least 56 blocks above minimum world height.
 
