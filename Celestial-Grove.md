@@ -11,9 +11,7 @@
 
 ## Description
 
-Celestial Groves are lush biomes that appear throughout the End, and the home of [Drifters](https://github.com/they-made-enderscape/enderscape/wiki/Drifter/). They are the rarest of all biomes, but are often sighted near [Veiled Woodlands](https://github.com/they-made-enderscape/enderscape/wiki/Veiled-Woodlands/). They have slightly denser fog than the End Highlands, and the nebulae and stars in their skies are tinted orange. 
-
-Drifters spawn throughout the Celestial Groves in groups of 3-6. Endermen appear at normal rates.
+Celestial Groves are lush biomes that appear throughout the End, and the home of [Drifters](https://github.com/they-made-enderscape/enderscape/wiki/Drifter/). They are the rarest of all biomes, but are often sighted near [Veiled Woodlands](https://github.com/they-made-enderscape/enderscape/wiki/Veiled-Woodlands/). They have slightly denser fog than the End Highlands, and the nebulae and stars in their skies are tinted orange.
 
 Much of the Celestial Groves' surface is covered in Celestial Overgrowth, which supports the growth of Celestial Growth, Bulb Flowers, and Celestial Chanterelles. Large Celestial Chanterelles appear frequently, towering above the ground. Flanger Berry Vines grow from their caps, bearing Flanger Berries at their ends. Chorus Plants, Chorus Sprouts, and Dry End Growth also appear growing on the End Stone.
 
