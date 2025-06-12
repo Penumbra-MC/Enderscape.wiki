@@ -77,6 +77,8 @@ End Cities, End Gateways, and Large End Gateways can generate in this biome.
 
 ## Gallery
 
+#### Screenshots
+
 <table>
   <tr>
     <td align="center" style="padding-right:10px; width:49%;">
