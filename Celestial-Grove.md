@@ -79,19 +79,23 @@ End Cities, End Gateways, and Large End Gateways can generate in this biome.
 
 <table>
   <tr>
-    <td style="padding-right:10px; width:49%;">
-      <img src="https://cdn.modrinth.com/data/btCrWvHr/images/36eabe5d420aa216bf28ff44b3a75191353c2f7b.png" style="width:100%;">
+    <td align="center" style="padding-right:10px; width:49%;">
+      <img src="https://cdn.modrinth.com/data/btCrWvHr/images/36eabe5d420aa216bf28ff44b3a75191353c2f7b.png" style="width:100%;"><br>
+      <small>Celestial Grove</small>
     </td>
-    <td style="width:49%;">
-      <img src="https://cdn.modrinth.com/data/btCrWvHr/images/56e3997fe5a6bfac7859c55d40840d1ea5e2eda3.png" style="width:100%;">
+    <td align="center" style="padding-right:10px; width:49%;">
+      <img src="https://cdn.modrinth.com/data/btCrWvHr/images/56e3997fe5a6bfac7859c55d40840d1ea5e2eda3.png" style="width:100%;"><br>
+      <small>Large Celestial Grove</small>
     </td>
   </tr>
   <tr>
-    <td style="padding-right:10px; width:49%;">
-      <img src="https://cdn.modrinth.com/data/btCrWvHr/images/b2366c6e500e277e1ffcbe28e06ce00e92613512.png" style="width:100%;">
+    <td align="center" style="padding-right:10px; width:49%;">
+      <img src="https://cdn.modrinth.com/data/btCrWvHr/images/b2366c6e500e277e1ffcbe28e06ce00e92613512.png" style="width:100%;"><br>
+      <small>"Home Away From Home"</small>
     </td>
-    <td style="width:49%;">
-      <img src="https://cdn.modrinth.com/data/btCrWvHr/images/ab10b0bd3d6a92ae03630f769f78088252057080.png" style="width:100%;">
+    <td align="center" style="padding-right:10px; width:49%;">
+      <img src="https://cdn.modrinth.com/data/btCrWvHr/images/ab10b0bd3d6a92ae03630f769f78088252057080.png" style="width:100%;"><br>
+      <small>Celestial Grove with Midnight lighting</small>
     </td>
   </tr>
 </table>
