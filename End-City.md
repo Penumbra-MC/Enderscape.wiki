@@ -17,23 +17,98 @@ End Cities generate at world surface in End Highlands, End Midlands, Magnia Crag
 
 ## Mobs
 
+Shulkers appear throughout End Cities, typically inside towers, arenas, and houses, alongside other areas.
+
 Natural hostile mob spawning is disabled within End Cities. Mobs spawn only from the End Trial Spawners. The number of mobs spawned scales with the number of players in range of each spawner.
 
-_(work-in-progress)_
+#### End Trial Spawner
+| Mob        | Spawn Weight |
+|------------|--------------|
+| Endermite  | 3⁄4          |
+| Rubblemite | 1⁄4          |
 
 ## Loot
 
-### Vaults
+<details>
+  <summary><b>Vault Loot</b></summary>
 
-- _(work-in-progress)_
+The vault in End ships always contain one Elytra.
 
-### Chests
+| Item                                      | Stack Size      | Chance per Roll |
+|-------------------------------------------|-----------------|-----------------|
+| Diamond Sword                             | 1               | 7.4%            |
+| Diamond Pickaxe                           | 1               | 7.4%            |
+| Diamond Axe                               | 1               | 7.4%            |
+| Diamond Shovel                            | 1               | 7.4%            |
+| Diamond Hoe                               | 1               | 7.4%            |
+| Diamond Helmet                            | 1               | 9.3%            |
+| Diamond Chestplate                        | 1               | 9.3%            |
+| Diamond Leggings                          | 1               | 9.3%            |
+| Diamond Boots                             | 1               | 9.3%            |
+| Iron Ingot                                | 4-10            | 18.2%           |
+| Gold Ingot                                | 2-6             | 18.2%           |
+| Diamond                                   | 2-8             | 12.1%           |
+| Emerald                                   | 2-6             | 12.1%           |
+| Blaze Rod                                 | 2-4             | 6.1%            |
+| Nebulite Shards                           | 2-12            | 3.0%            |
+| Golden Carrot                             | 1-8             | 10.0%           |
+| Golden Apple                              | 1-2             | 2.5%            |
+| Enchanted Golden Apple                    | 1               | 0.25%           |
+| Music Disc (lunarbunten - glare)          | 1               | 6.0%            |
+| Mirror                                    | 1               | 6.0%            |
+| Spire Armor Trim                          | 1               | 6.0%            |
+| Crescent Banner Pattern                   | 1               | 4.0%            |
+| Stasis Armor Trim                         | 1               | 4.0%            |
+| Enchanted Book                            | 1               | 12.5%           |
+| Enchanted Book (Lightspeed)               | 1               | 2.5%            |
+| Enchanted Book (Bundling/Rebound)         | 1               | 2.5%            |
+| Enchanted Book (Transdimensional/Mending) | 1               | 1.0%            |
 
-- _(work-in-progress)_
+</details>
+
+<details>
+  <summary><b>Chest Loot</b></summary>
+
+| Item                                      | Stack Size      | Chance per Roll |
+|-------------------------------------------|-----------------|-----------------|
+| Chorus Fruit                              | 2-6             | 12.0%           |
+| Flanger Berry (in Celestial Groves)       | 2-4             | 10.0%           |
+| Bread                                     | 2-5             | 8.0%            |
+| Ender Pearl                               | 1-2             | 8.0%            |
+| Spectral Arrow                            | 4-8             | 8.0%            |
+| Honey Bottle                              | 1-3             | 6.0%            |
+| Diamond                                   | 1-2             | 4.0%            |
+| Gold Ingot                                | 1-4             | 4.0%            |
+| Iron Ingot                                | 2-8             | 4.0%            |
+| Glass Bottle                              | 1-3             | 4.0%            |
+| Gunpowder                                 | 2-4             | 4.0%            |
+| Lodestone                                 | 1               | 4.0%            |
+| Iron Sword                                | 1               | 3.0%            |
+| Iron Pickaxe                              | 1               | 3.0%            |
+| Iron Axe                                  | 1               | 3.0%            |
+| Iron Hoe                                  | 1               | 3.0%            |
+| Iron Helmet                               | 1               | 3.0%            |
+| Iron Chestplate                           | 1               | 3.0%            |
+| Iron Leggings                             | 1               | 3.0%            |
+| Iron Boots                                | 1               | 3.0%            |
+| Enchanted Bow                             | 1               | 3.0%            |
+| Magenta Dye                               | 3-6             | 1.0%            |
+| Black Dye                                 | 3-6             | 1.0%            |
+| Splash Potion (Instant Healing II)        | 1-2             | 1.0%            |
+| Splash Potion (Instant Harming II)        | 1-2             | 1.0%            |
+| Splash Potion (Extended Slow Falling)     | 1-2             | 1.0%            |
+
+</details>
 
 ## Advancements
 
-- _(work-in-progress)_
+| Name                             | Actual Requirements                                                                    |
+|----------------------------------|----------------------------------------------------------------------------------------|
+| The City at the End of the Game  | Enter an End City.                                                                     |
+| Lifting the Lockdown             | Use an End City Key on an End Vault.                                                   |
+| Sky's the Limit                  | Have Elytra in your inventory.                                                         |
+| Great View From Up Here          | Move 30 blocks vertically with the Levitation effect applied, regardless of direction. |
+
 
 ## Videos
 - [Revamping End Cities! ~ Enderscape 1.0 Preview](https://youtu.be/mZ986MharFA)
