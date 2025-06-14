@@ -1,0 +1,76 @@
+#### Game Design
+- lunarbunten
+- vye
+- Konci
+- Ninni
+- Orcinus
+
+#### Programming
+- lunarbunten
+- Orcinus
+- vye
+- Ninni
+- ArathainFarqoe
+
+#### Mob Design
+- lunarbunten
+- vye
+- Konci
+- marleyinbloom
+
+#### Structure Design
+- lunarbunten
+- Konci
+- vye
+- Walls
+
+#### Artwork
+- lunarbunten
+- Ninni
+- Konci
+- ArathainFarqoe
+
+#### Concept Art
+- lunarbunten
+- Ninni
+- Konci
+- vye
+- marleyinbloom
+- FourTimesCold
+
+#### Promotional Artwork
+- lunarbunten
+- marleyinbloom
+- Aigis
+
+#### Sound Design
+- lunarbunten
+- vye
+- Ninni
+- dopadream
+
+#### Music
+- lunarbunten
+- vye
+
+#### NeoForge Port
+- Luke Bemish
+
+#### Localization
+- Julius
+- Konci
+
+#### Special Thanks
+- Abysa
+- Aigis
+- Draradech
+- FusionSwarly
+- ishland
+- Lyof
+- marleyinbloom
+- paulevs
+- Ramixin
+- Rebel459
+- xirobi
+
+... and Mojang Studios, C418, Lena Raine, and others, whose work made this possible ♡
