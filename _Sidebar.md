@@ -1,3 +1,5 @@
+#### [Home](https://github.com/they-made-enderscape/enderscape/wiki)
+
 ### Biomes
 - [Celestial Grove](https://github.com/they-made-enderscape/enderscape/wiki/Celestial-Grove)
 - [Corrupt Barrens](https://github.com/they-made-enderscape/enderscape/wiki/Corrupt-Barrens)
@@ -19,3 +21,5 @@
 ### Miscellaneous
 - [Advancements](https://github.com/they-made-enderscape/enderscape/wiki/Advancements) ⚠️
 - [Enchantments](https://github.com/they-made-enderscape/enderscape/wiki/Enchantments) ⚠️
+
+#### [Credits](https://github.com/they-made-enderscape/enderscape/wiki/Credits)
