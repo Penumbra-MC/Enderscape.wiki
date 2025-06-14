@@ -1,4 +1,4 @@
-#### [Home](https://github.com/they-made-enderscape/enderscape/wiki)
+## [Home](https://github.com/they-made-enderscape/enderscape/wiki)
 
 ### Biomes
 - [Celestial Grove](https://github.com/they-made-enderscape/enderscape/wiki/Celestial-Grove)
@@ -22,4 +22,4 @@
 - [Advancements](https://github.com/they-made-enderscape/enderscape/wiki/Advancements) ⚠️
 - [Enchantments](https://github.com/they-made-enderscape/enderscape/wiki/Enchantments) ⚠️
 
-#### [Credits](https://github.com/they-made-enderscape/enderscape/wiki/Credits)
+## [Credits](https://github.com/they-made-enderscape/enderscape/wiki/Credits)
