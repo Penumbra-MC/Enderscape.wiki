@@ -2,8 +2,8 @@
   <tr>
     <td valign="top" style="padding-right: 40px;">
       <div align="center" style="padding-bottom: 8px;">
-        <img src="https://i.imgur.com/ZarXJsF.png" width="100px"><br>
-        <strong>Rubblemite</strong>
+        <strong>Rubblemite</strong><br><br>
+        <img src="https://i.imgur.com/ZarXJsF.png" width="100px">
       </div>
       <table style="border-collapse: separate; border-spacing: 0 8px;">
         <tr>
