@@ -15,7 +15,7 @@
 ### Items
 #### Tools
 - [Drift Leggings](https://github.com/they-made-enderscape/enderscape/wiki/Drift-Leggings) ⚠️
-- [Magnia Attractor](https://github.com/they-made-enderscape/enderscape/wiki/Magnia-Attractor) ⚠️
+- [Magnia Attractor](https://github.com/they-made-enderscape/enderscape/wiki/Magnia-Attractor)
 - [Mirror](https://github.com/they-made-enderscape/enderscape/wiki/Mirror)
 - [Rubble Shield](https://github.com/they-made-enderscape/enderscape/wiki/Rubble-Shield) ⚠️
 ### Miscellaneous
