@@ -25,7 +25,7 @@
     </tr>
     <tr>
       <td><a href="https://github.com/they-made-enderscape/enderscape/wiki/Transdimensional">Transdimensional</a></td>
-      <td>Allows teleportation between dimensions.</td>
+      <td>Allows teleportation between dimensions with matching coordinate scales.</td>
       <td>1</td>
       <td>Mirror</td>
       <td>1</td>
