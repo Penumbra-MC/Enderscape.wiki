@@ -14,6 +14,9 @@
 - [Rubblemite](https://github.com/they-made-enderscape/enderscape/wiki/Rubblemite)
 - [Rustle](https://github.com/they-made-enderscape/enderscape/wiki/Rustle)
 ### Items
+#### Ingredients
+- [Nebulite](https://github.com/they-made-enderscape/enderscape/wiki/Nebulite)
+#### Tools
 - [Drift Leggings](https://github.com/they-made-enderscape/enderscape/wiki/Drift-Leggings)
 - [Magnia Attractor](https://github.com/they-made-enderscape/enderscape/wiki/Magnia-Attractor)
 - [Mirror](https://github.com/they-made-enderscape/enderscape/wiki/Mirror)
