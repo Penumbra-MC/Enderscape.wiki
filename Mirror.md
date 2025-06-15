@@ -115,5 +115,5 @@ The Mirror can receive the following enchantments:
 | A Link Between Worlds      | Teleport to a different dimension using a Mirror enchanted with Transdimensional. |
 
 ## Trivia
-- The Mirror were originally inspired by the Magic Mirror from _The Legend of Zelda: A Link to the Past_, an item that lets the player instantly travel between the Light World and Dark World.
+- The Mirror was originally inspired by the Magic Mirror from _The Legend of Zelda: A Link to the Past_, an item that lets the player instantly travel between the Light World and Dark World.
 - The Mirror item texture was meant to occasionally blink, but this wasn't implemented due to issues with Minecraft's animation system.
