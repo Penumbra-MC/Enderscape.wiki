@@ -39,8 +39,7 @@
   </tr>
 </table>
 
-
-#
+---
 
 Rustles are passive mobs unique to [Veiled Woodlands](https://github.com/they-made-enderscape/enderscape/wiki/Veiled-Woodlands), and a passive source of [String](https://minecraft.wiki/w/String).
 
