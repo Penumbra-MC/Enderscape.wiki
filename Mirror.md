@@ -103,7 +103,7 @@ The Mirror can receive the following enchantments:
 | Name            | Description                                                               | Max Level | Method | Weight |
 |-----------------|---------------------------------------------------------------------------|-----------|--------|--------|
 | Lightspeed      | Increases the distance you can travel.                                    | III       | Anvil  | 1      |
-| Transdimensional| Allows traveling between dimensions that have the same coordinate scales. | I         | Anvil  | 1      |
+| Transdimensional| Allows teleportation between dimensions with matching coordinate scales.  | I         | Anvil  | 1      |
 
 
 ## Advancements
@@ -112,7 +112,7 @@ The Mirror can receive the following enchantments:
 |----------------------------|-----------------------------------------------------------------------------------|
 | Through the Looking Glass  | Teleport with a Mirror.                                                           |
 | Not Quite Long Distance    | Use a Mirror to teleport a horizontal distance of 2000 blocks or more.            |
-| A Link Between Worlds      | Teleport to a different dimension using a Mirror enchanted with Transdimensional. |
+| A Link Between Worlds      | Teleport to a different dimension using a Mirror.                                 |
 
 ## Trivia
 - The Mirror was originally inspired by the Magic Mirror from _The Legend of Zelda: A Link to the Past_, an item that lets the player instantly travel between the Light World and Dark World.
