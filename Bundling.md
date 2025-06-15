@@ -30,7 +30,7 @@
 
 #
 
-Bundling is an enchantment for [Magnia Attractors](https://github.com/they-made-enderscape/enderscape/wiki/Magnia-Attractor) that automatically adds picked up items to the first Bundle containing a matching item.
+Bundling is an enchantment for [Magnia Attractors](https://github.com/they-made-enderscape/enderscape/wiki/Magnia-Attractor) that automatically adds picked up items to the first Bundle containing a matching item when applicable.
 
 ## Obtaining
 
