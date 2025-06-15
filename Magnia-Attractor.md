@@ -1,8 +1,8 @@
 <table>
   <tr>
     <td align="center" style="padding-bottom: 8px;">
-      <img src="https://i.imgur.com/IbCuRxH.png" width="128" /><br>
-      <strong>Magnia Attractor</strong>
+      <strong>Magnia Attractor</strong><br><br>
+      <img src="https://i.imgur.com/IbCuRxH.png" width="128" />
     </td>
   </tr>
   <tr>
