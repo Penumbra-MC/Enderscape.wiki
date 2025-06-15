@@ -2,8 +2,8 @@
   <tr>
     <td valign="top" style="padding-right: 40px;">
       <div align="center" style="padding-bottom: 8px;">
-        <img src="https://i.imgur.com/7oasYA5.png" width="300"><br>
-        <strong>Drifter</strong>
+        <strong>Drifter</strong><br><br>
+        <img src="https://i.imgur.com/7oasYA5.png" width="300">
       </div>
       <table>
         <tr>
@@ -42,8 +42,8 @@
     </td>
     <td valign="top">
       <div align="center" style="padding-bottom: 8px;">
-        <img src="https://i.imgur.com/sRNVpSA.png" width="150"><br>
-        <strong>Driftlet</strong>
+        <strong>Driftlet</strong><br><br>
+        <img src="https://i.imgur.com/sRNVpSA.png" width="150">
       </div>
       <table>
         <tr>
