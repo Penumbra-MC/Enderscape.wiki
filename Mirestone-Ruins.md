@@ -13,7 +13,7 @@
 
 Left behind in pursuit of grandeur, Mirestone Ruins are found throughout Corrupt Barrens.
 
-They are ruined settlements branching from a central fountain, with paths leading to scattered houses, altars, and bunkers. Chests found throughout contain moderately useful items, some unavailable elsewhere in the End. These chests are also the only source of the music disc "vye - decay".
+They are ruined settlements branching from a central fountain, with paths leading to scattered houses, altars, and bunkers. Chests found throughout contain moderately useful items, some unavailable elsewhere in the End. These chests are also the only source of the Music Disc "vye - decay".
 
 ## Loot
 
