@@ -8,7 +8,7 @@
 
 ## Description
 
-End Highlands and End Midlands comprise most of the End. Chorus Plants and Chorus Sprouts are common here, while Dry End Growth appears less frequently.
+End Highlands and End Midlands comprise most of the End. Chorus Plants and Chorus Sprouts are common here, while Dry End Growth appears infrequently.
 
 [End Cities](https://github.com/they-made-enderscape/enderscape/wiki/End-City), End Gateways, and Large End Gateways can generate in this biome.
 
