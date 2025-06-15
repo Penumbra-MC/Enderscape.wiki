@@ -47,7 +47,7 @@ It can be powered on and off by using it in your hand or right-clicking it in yo
 
 ### Attracting
 
-When a mob has a fueled and powered Magnia Attractor in their inventory, nearby items and experience orbs will be pulled to them in a 20x8x20 area.
+When a mob has a fueled and powered Magnia Attractor in their inventory, nearby items and experience orbs in a 20x8x20 area will be pulled to them.
 
 ### Cost
 
