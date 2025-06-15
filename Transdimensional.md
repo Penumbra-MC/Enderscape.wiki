@@ -30,7 +30,7 @@
 
 #
 
-Transdimensional is an enchantment for [Mirrors](https://github.com/they-made-enderscape/enderscape/wiki/Mirror) that allows the user to travel between dimensions with matching coordinate scales.
+Transdimensional is an enchantment for [Mirrors](https://github.com/they-made-enderscape/enderscape/wiki/Mirror) that allows the user to travel between dimensions with matching coordinate scales at the cost of the Mirror's maximum fuel capacity.
 
 ## Obtaining
 
