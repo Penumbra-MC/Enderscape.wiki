@@ -1,6 +1,7 @@
 ## [Home](https://github.com/they-made-enderscape/enderscape/wiki)
 
 ### Biomes
+- [End Highlands & Midlands](https://github.com/they-made-enderscape/enderscape/wiki/End-Highlands-&-Midlands)
 - [Celestial Grove](https://github.com/they-made-enderscape/enderscape/wiki/Celestial-Grove)
 - [Corrupt Barrens](https://github.com/they-made-enderscape/enderscape/wiki/Corrupt-Barrens)
 - [Magnia Crags](https://github.com/they-made-enderscape/enderscape/wiki/Magnia-Crags)
