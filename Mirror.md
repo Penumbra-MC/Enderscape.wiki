@@ -21,7 +21,7 @@
           <td>No</td>
         </tr>
         <tr>
-          <td><strong>Maximum Fuel</strong></td>
+          <td><strong>Fuel Capacity</strong></td>
           <td>5</td>
         </tr>
       </table>
