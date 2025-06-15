@@ -15,7 +15,7 @@ Magnia Crags are desolate biomes common throughout the End. The nebulae and star
 
 Veins of Magnia run along the surfaces and undersides of the Magnia Crags. Alluring Magnia appears on the surface, and Repulsive Magnia beneath. Arches of Alluring Magnia are often found, and occasional Magnia "towers" emerge from the surface, with stems of Repulsive Magnia leading to a bulb of Alluring Magnia surrounded by rings. Alluring Magnia Sprouts are found growing on Alluring Magnia, and Repulsive Magnia Sprouts on Repulsive Magnia.
 
-Chorus Plants and Chorus Sprouts appear less often than in End Highlands, while Dry End Growth is much more common.
+Chorus Plants and Chorus Sprouts appear less often than in [End Highlands](https://github.com/they-made-enderscape/enderscape/wiki/End-Highlands-&-Midlands), while Dry End Growth is much more common.
 
 [End Cities](https://github.com/they-made-enderscape/enderscape/wiki/End-City), End Gateways, and Large End Gateways can generate in this biome.
 
