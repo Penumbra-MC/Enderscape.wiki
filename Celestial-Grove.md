@@ -15,7 +15,7 @@ Celestial Groves are lush biomes that appear throughout the End, and the home of
 
 Much of the Celestial Groves' surface is covered in Celestial Overgrowth, which supports the growth of Celestial Growth, Bulb Flowers, and Celestial Chanterelles. Large Celestial Chanterelles appear frequently, towering above the ground. Flanger Berry Vines grow from their caps, bearing Flanger Berries at their ends. Chorus Plants, Chorus Sprouts, and Dry End Growth also appear growing on the End Stone.
 
-End Cities, End Gateways, and Large End Gateways can generate in this biome.
+[End Cities](https://github.com/they-made-enderscape/enderscape/wiki/End-City), End Gateways, and Large End Gateways can generate in this biome.
 
 ## Mobs
 
