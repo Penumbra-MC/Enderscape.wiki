@@ -15,7 +15,7 @@ Veiled Woodlands are dense forests that appear throughout the End, and the home 
 
 Most of the Veiled Woodlands' surface is covered in silk-like growth. Wisp Growth, Wisp Sprouts, and Wisp Flowers thrive on the Veiled End Stone. Veiled trees root into the End Stone below, with their leaves visible above. Veiled Vines grow from the Veiled Leaves, emitting particles that drift away in the wind. Chorus Plants, Chorus Sprouts, and Dry End Growth also appear growing on the End Stone.
 
-End Cities, End Gateways, and Large End Gateways can generate in this biome.
+[End Cities](https://github.com/they-made-enderscape/enderscape/wiki/End-City), End Gateways, and Large End Gateways can generate in this biome.
 
 ## Mobs
 
