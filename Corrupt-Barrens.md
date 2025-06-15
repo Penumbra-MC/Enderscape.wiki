@@ -24,7 +24,7 @@ The surfaces and undersides of Corrupt Barrens are layered with Mirestone, often
 | Mob        | Spawn Weight | Group Size |
 |------------|--------------|------------|
 | Endermite  | 4⁄5          | 1-1        |
-| Rubblemite | 1⁄5          | 1-1        |
+| [Rubblemite](https://github.com/they-made-enderscape/enderscape/wiki/Rubblemite) | 1⁄5          | 1-1        |
 
 ## Music
 
