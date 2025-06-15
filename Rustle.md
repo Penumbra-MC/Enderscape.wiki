@@ -2,8 +2,8 @@
   <tr>
     <td valign="top" style="padding-right: 40px;">
       <div align="center" style="padding-bottom: 8px;">
-        <img src="https://i.imgur.com/w9edACA.png" width="200"><br>
-        <strong>Drifter</strong>
+        <img src="https://i.imgur.com/w9edACA.png" width="150"><br>
+        <strong>Rustle</strong>
       </div>
       <table>
         <tr>
