@@ -11,7 +11,7 @@
 
 ## Description
 
-Corrupt Barrens are dense biomes that appear uncommonly throughout the End, and one of the few where Endermen do not spawn. They have much denser fog than the End Highlands, and the nebulae and stars in their skies are very faint.
+Corrupt Barrens are dense biomes that appear uncommonly throughout the End, and one of the few where Endermen do not spawn. They have much denser fog than the [End Highlands](https://github.com/they-made-enderscape/enderscape/wiki/End-Highlands-&-Midlands), and the nebulae and stars in their skies are very faint.
 
 The surfaces and undersides of Corrupt Barrens are layered with Mirestone, often covered by Corrupt Overgrowth. Corrupt Growth grows in dense patches on the surfaces and ceilings. Murublight Chanterelles are found on the surface, while large Murublight Chanterelles and clusters of Blinklight Vines grow beneath. Pillars of Mirestone often emerge from Mirestone on the surface.
 
