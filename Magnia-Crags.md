@@ -26,7 +26,7 @@ Chorus Plants and Chorus Sprouts appear less often than in [End Highlands](https
 | Mob       | Spawn Weight | Group Size |
 |-----------|--------------|------------|
 | Enderman  | 10⁄14        | 4–4        |
-| Rubblemite| 4⁄14         | 2–3        |
+| [Rubblemite](https://github.com/they-made-enderscape/enderscape/wiki/Rubblemite) | 4⁄14         | 2–3        |
 
 ## Music
 
