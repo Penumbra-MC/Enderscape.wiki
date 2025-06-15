@@ -1,4 +1,44 @@
-<img src="https://i.imgur.com/w9edACA.png" width="25%">
+<table>
+  <tr>
+    <td valign="top" style="padding-right: 40px;">
+      <div align="center" style="padding-bottom: 8px;">
+        <img src="https://i.imgur.com/w9edACA.png" width="200"><br>
+        <strong>Drifter</strong>
+      </div>
+      <table>
+        <tr>
+          <td><strong><a href="https://minecraft.wiki/w/Health" target="_blank" rel="noopener noreferrer">Health points</a></strong></td>
+          <td>10 (♡♡♡♡♡)</td>
+        </tr>
+        <tr>
+          <td><strong>Behavior</strong></td>
+          <td>Passive</td>
+        </tr>
+        <tr>
+          <td><strong><a href="https://minecraft.wiki/w/Mob" target="_blank" rel="noopener noreferrer">Mob</a></strong> type</td>
+          <td>Animal</td>
+        </tr>
+        <tr>
+          <td><strong><a href="https://minecraft.wiki/w/Hitbox" target="_blank" rel="noopener noreferrer">Hitbox size</a></strong></td>
+          <td>Height: 0.5 blocks<br>Width: 0.6 blocks</td>
+        </tr>
+        <tr>
+          <td><strong><a href="https://minecraft.wiki/w/Attribute#movement_speed" target="_blank" rel="noopener noreferrer">Movement speed</a></strong></td>
+          <td>0.13</td>
+        </tr>
+        <tr>
+          <td><strong><a href="https://minecraft.wiki/w/Mob_spawning" target="_blank" rel="noopener noreferrer">Spawn</a></strong></td>
+          <td><a href="https://github.com/they-made-enderscape/enderscape/wiki/Veiled-Woodlands">Veiled Woodlands</a></td>
+        </tr>
+        <tr>
+          <td><strong>Usable Items</strong></td>
+          <td>Murublight Shelf<br>Shears<br>Lead</td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+
 
 #
 
