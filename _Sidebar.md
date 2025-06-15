@@ -8,7 +8,7 @@
 - [Veiled Woodlands](https://github.com/they-made-enderscape/enderscape/wiki/Veiled-Woodlands)
 ### Structures
 - [End City](https://github.com/they-made-enderscape/enderscape/wiki/End-City)
-- [Mirestone Ruins](https://github.com/they-made-enderscape/enderscape/wiki/Mirestone-Ruins) ⚠️
+- [Mirestone Ruins](https://github.com/they-made-enderscape/enderscape/wiki/Mirestone-Ruins)
 ### Mobs
 - [Drifter](https://github.com/they-made-enderscape/enderscape/wiki/Drifter)
 - [Rubblemite](https://github.com/they-made-enderscape/enderscape/wiki/Rubblemite)
