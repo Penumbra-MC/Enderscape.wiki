@@ -35,7 +35,7 @@
 
 #
 
-Drift Leggings are a type of leggings made from [Drift Jelly Bottles](https://github.com/they-made-enderscape/enderscape/wiki/Drift-Jelly-Bottle) and [Nebulite](https://github.com/they-made-enderscape/enderscape/wiki/Nebulite). They match [Diamond Leggings](https://minecraft.wiki/w/Diamond_Leggings) in durability and armor toughness but provide the same protection level as [Chainmail Leggings](https://minecraft.wiki/w/Chainmail_Leggings). They also grant +20% speed, +60% safe fall distance, -40% gravity, and reduced air resistance.
+Drift Leggings are a type of leggings made from [Drift Jelly Bottles](https://github.com/they-made-enderscape/enderscape/wiki/Drift-Jelly-Bottle) and [Nebulite](https://github.com/they-made-enderscape/enderscape/wiki/Nebulite). They match [Diamond Leggings](https://minecraft.wiki/w/Diamond_Leggings) in durability and armor toughness but provide the same protection level as [Chainmail Leggings](https://minecraft.wiki/w/Chainmail_Leggings). They also grant increased speed, safe fall distance, lower gravity, and reduced air resistance.
 
 ## Obtaining
 
@@ -51,7 +51,7 @@ When worn, Drift Leggings provide 4 armor points, 2 armor toughness, +20% speed,
 
 Two damaged Drift Leggings can be combined through [crafting](https://minecraft.wiki/w/Crafting) or using the [grindstone](https://minecraft.wiki/w/Grindstone). The durability of the used Drift Leggings are added together, plus an extra 5% durability. Both the crafting table and grindstone methods do not keep the enchantments of either leggings.
 
-Drift Leggings can also be repaired in an [anvil](https://minecraft.wiki/w/Anvil) by adding Drift Jelly Bottles, with each bottle restoring 25% the leggings' maximum durability, rounded down. Two Drift Leggings can also be combined in an anvil. Both methods using the anvil preserves the leggings's [enchantments](https://minecraft.wiki/w/Enchantment).
+Drift Leggings can also be repaired in an [anvil](https://minecraft.wiki/w/Anvil) by adding Drift Jelly Bottles, with each bottle restoring 25% the leggings' maximum durability, rounded down. Two Drift Leggings can also be combined in an anvil. Both methods using the anvil preserve the leggings' [enchantments](https://minecraft.wiki/w/Enchantment).
 
 ## Advancements
 
