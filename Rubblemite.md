@@ -47,8 +47,8 @@
         <tr>
           <td><strong><a href="https://minecraft.wiki/w/Mob_spawning" target="_blank" rel="noopener noreferrer">Spawn</a></strong></td>
           <td style="line-height: 1.5;">
-            End Highlands<br>
-            End Midlands<br>
+            <a href="https://github.com/they-made-enderscape/enderscape/wiki/End-Highlands-&-Midlands">End Highlands</a><br>
+            <a href="https://github.com/they-made-enderscape/enderscape/wiki/End-Highlands-&-Midlands">End Midlands</a><br>
             <a href="https://github.com/they-made-enderscape/enderscape/wiki/Corrupt-Barrens">Corrupt Barrens</a><br>
             <a href="https://github.com/they-made-enderscape/enderscape/wiki/Magnia-Crags">Magnia Crags</a><br>
             <a href="https://github.com/they-made-enderscape/enderscape/wiki/Veiled-Woodlands">Veiled Woodlands</a><br>
