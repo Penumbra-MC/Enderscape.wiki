@@ -1,8 +1,8 @@
 <table>
   <tr>
     <td align="center" style="padding-bottom: 8px;">
-      <img src="https://i.imgur.com/TzePZMi.png" width="128" /><br>
-      <strong>Mirror</strong>
+      <strong>Mirror</strong><br><br>
+      <img src="https://i.imgur.com/TzePZMi.png" width="128" />
     </td>
   </tr>
   <tr>
