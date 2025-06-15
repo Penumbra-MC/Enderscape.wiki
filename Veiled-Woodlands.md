@@ -11,7 +11,7 @@
 
 ## Description
 
-Veiled Woodlands are dense forests that appear throughout the End, and the home of [Rustles](https://github.com/they-made-enderscape/enderscape/wiki/Rustle/). They have rather dense fog compared to End Highlands, and the nebulae and stars in their skies are tinted blue.
+Veiled Woodlands are dense forests that appear throughout the End, and the home of [Rustles](https://github.com/they-made-enderscape/enderscape/wiki/Rustle/). They have rather dense fog compared to [End Highlands](https://github.com/they-made-enderscape/enderscape/wiki/End-Highlands-&-Midlands), and the nebulae and stars in their skies are tinted blue.
 
 Most of the Veiled Woodlands' surface is covered in silk-like growth. Wisp Growth, Wisp Sprouts, and Wisp Flowers thrive on the Veiled End Stone. Veiled trees root into the End Stone below, with their leaves visible above. Veiled Vines grow from the Veiled Leaves, emitting particles that drift away in the wind. Chorus Plants, Chorus Sprouts, and Dry End Growth also appear growing on the End Stone.
 
