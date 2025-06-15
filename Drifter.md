@@ -1,17 +1,89 @@
 <table>
   <tr>
-    <td align="center" style="padding-right:10px; width:49%;">
-      <img src="https://i.imgur.com/7oasYA5.png" width="300"><br>
-      <small>Drifter</small>
+    <td valign="top" style="padding-right: 40px;">
+      <div align="center" style="padding-bottom: 8px;">
+        <img src="https://i.imgur.com/7oasYA5.png" width="300"><br>
+        <strong>Drifter</strong>
+      </div>
+      <table>
+        <tr>
+          <td><strong><a href="https://minecraft.wiki/w/Health" target="_blank" rel="noopener noreferrer">Health points</a></strong></td>
+          <td>16 (♡♡♡♡♡♡♡♡)</td>
+        </tr>
+        <tr>
+          <td><strong>Behavior</strong></td>
+          <td>Passive</td>
+        </tr>
+        <tr>
+          <td><strong><a href="https://minecraft.wiki/w/Mob" target="_blank" rel="noopener noreferrer">Mob</a></strong> type</td>
+          <td>Animal</td>
+        </tr>
+        <tr>
+          <td><strong><a href="https://minecraft.wiki/w/Hitbox" target="_blank" rel="noopener noreferrer">Hitbox size</a></strong></td>
+          <td>Height: 2.9 blocks<br>Width: 1.9 blocks</td>
+        </tr>
+        <tr>
+          <td><strong><a href="https://minecraft.wiki/w/Attribute#movement_speed" target="_blank" rel="noopener noreferrer">Movement speed</a></strong></td>
+          <td>0.1</td>
+        </tr>
+        <tr>
+          <td><strong><a href="https://minecraft.wiki/w/Attribute#flying_speed" target="_blank" rel="noopener noreferrer">Flying speed</a></strong></td>
+          <td>0.4</td>
+        </tr>
+        <tr>
+          <td><strong><a href="https://minecraft.wiki/w/Mob_spawning" target="_blank" rel="noopener noreferrer">Spawn</a></strong></td>
+          <td><a href="https://github.com/they-made-enderscape/enderscape/wiki/Celestial-Grove">Celestial Grove</a></td>
+        </tr>
+        <tr>
+          <td><strong>Usable Items</strong></td>
+          <td>Chorus Fruit<br>Flanger Berry<br>Glass Bottle<br>Lead</td>
+        </tr>
+      </table>
     </td>
-    <td align="center" style="width:49%;">
-      <img src="https://i.imgur.com/sRNVpSA.png" width="150"><br>
-      <small>Driftlet</small>
+    <td valign="top">
+      <div align="center" style="padding-bottom: 8px;">
+        <img src="https://i.imgur.com/sRNVpSA.png" width="150"><br>
+        <strong>Driftlet</strong>
+      </div>
+      <table>
+        <tr>
+          <td><strong><a href="https://minecraft.wiki/w/Health" target="_blank" rel="noopener noreferrer">Health points</a></strong></td>
+          <td>8 (♡♡♡♡)</td>
+        </tr>
+        <tr>
+          <td><strong>Behavior</strong></td>
+          <td>Passive</td>
+        </tr>
+        <tr>
+          <td><strong><a href="https://minecraft.wiki/w/Mob" target="_blank" rel="noopener noreferrer">Mob</a></strong> type</td>
+          <td>Animal</td>
+        </tr>
+        <tr>
+          <td><strong><a href="https://minecraft.wiki/w/Hitbox" target="_blank" rel="noopener noreferrer">Hitbox size</a></strong></td>
+          <td>Height: 1.3 blocks<br>Width: 1.15 blocks</td>
+        </tr>
+        <tr>
+          <td><strong><a href="https://minecraft.wiki/w/Attribute#movement_speed" target="_blank" rel="noopener noreferrer">Movement speed</a></strong></td>
+          <td>0.1</td>
+        </tr>
+        <tr>
+          <td><strong><a href="https://minecraft.wiki/w/Attribute#flying_speed" target="_blank" rel="noopener noreferrer">Flying speed</a></strong></td>
+          <td>0.5</td>
+        </tr>
+        <tr>
+          <td><strong><a href="https://minecraft.wiki/w/Mob_spawning" target="_blank" rel="noopener noreferrer">Spawn</a></strong></td>
+          <td><a href="https://github.com/they-made-enderscape/enderscape/wiki/Celestial-Grove">Celestial Grove</a></td>
+        </tr>
+        <tr>
+          <td><strong>Usable Items</strong></td>
+          <td>Chorus Fruit<br>Flanger Berry<br>Lead</td>
+        </tr>
+      </table>
     </td>
   </tr>
 </table>
 
-#
+---
 
 Drifters are passive mobs unique to [Celestial Groves](https://github.com/they-made-enderscape/enderscape/wiki/Celestial-Grove). They can be bounced on, and are the source of Drift Jelly.
 
