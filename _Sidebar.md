@@ -14,13 +14,16 @@
 - [Rubblemite](https://github.com/they-made-enderscape/enderscape/wiki/Rubblemite)
 - [Rustle](https://github.com/they-made-enderscape/enderscape/wiki/Rustle)
 ### Items
-#### Tools
 - [Drift Leggings](https://github.com/they-made-enderscape/enderscape/wiki/Drift-Leggings)
 - [Magnia Attractor](https://github.com/they-made-enderscape/enderscape/wiki/Magnia-Attractor)
 - [Mirror](https://github.com/they-made-enderscape/enderscape/wiki/Mirror)
 - [Rubble Shield](https://github.com/they-made-enderscape/enderscape/wiki/Rubble-Shield)
+### Enchantments
+- [Bundling](https://github.com/they-made-enderscape/enderscape/wiki/Bundling)
+- [Lightspeed](https://github.com/they-made-enderscape/enderscape/wiki/Lightspeed)
+- [Transdimensional](https://github.com/they-made-enderscape/enderscape/wiki/Transdimensional)
+- [Rebound](https://github.com/they-made-enderscape/enderscape/wiki/Rebound)
 ### Miscellaneous
 - [Advancements](https://github.com/they-made-enderscape/enderscape/wiki/Advancements) ⚠️
-- [Enchantments](https://github.com/they-made-enderscape/enderscape/wiki/Enchantments) ⚠️
 
 ## [Credits](https://github.com/they-made-enderscape/enderscape/wiki/Credits)
