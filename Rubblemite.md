@@ -1,6 +1,66 @@
-<img src="https://i.imgur.com/ZarXJsF.png" width="12%">
+<table>
+  <tr>
+    <td valign="top" style="padding-right: 40px;">
+      <div align="center" style="padding-bottom: 8px;">
+        <img src="https://i.imgur.com/ZarXJsF.png" width="100px"><br>
+        <strong>Rubblemite</strong>
+      </div>
+      <table style="border-collapse: separate; border-spacing: 0 8px;">
+        <tr>
+          <td><strong><a href="https://minecraft.wiki/w/Health" target="_blank" rel="noopener noreferrer">Health points</a></strong></td>
+          <td>6 (♡♡♡)</td>
+        </tr>
+        <tr>
+          <td><strong><a href="https://minecraft.wiki/w/Armor" target="_blank" rel="noopener noreferrer">Armor points</a></strong></td>
+          <td>15</td>
+        </tr>
+        <tr>
+          <td><strong>Behavior</strong></td>
+          <td>Hostile</td>
+        </tr>
+        <tr>
+          <td><strong><a href="https://minecraft.wiki/w/Mob" target="_blank" rel="noopener noreferrer">Mob</a></strong> type</td>
+          <td>
+            <a href="https://minecraft.wiki/w/Arthropod" target="_blank" rel="noopener noreferrer">Arthropod</a>, 
+            <a href="https://minecraft.wiki/w/Monster" target="_blank" rel="noopener noreferrer">Monster</a>
+          </td>
+        </tr>
+        <tr>
+          <td><strong>Attack strength</strong></td>
+          <td>
+            Easy: 4<br>
+            Normal: 6<br>
+            Hard: 9
+          </td>
+        </tr>
+        <tr>
+          <td><strong><a href="https://minecraft.wiki/w/Hitbox" target="_blank" rel="noopener noreferrer">Hitbox size</a></strong></td>
+          <td>
+            Height: 0.4 blocks<br>
+            Width: 0.55 blocks
+          </td>
+        </tr>
+        <tr>
+          <td><strong><a href="https://minecraft.wiki/w/Attribute#movement_speed" target="_blank" rel="noopener noreferrer">Movement speed</a></strong></td>
+          <td>0.28</td>
+        </tr>
+        <tr>
+          <td><strong><a href="https://minecraft.wiki/w/Mob_spawning" target="_blank" rel="noopener noreferrer">Spawn</a></strong></td>
+          <td style="line-height: 1.5;">
+            End Highlands<br>
+            End Midlands<br>
+            <a href="https://github.com/they-made-enderscape/enderscape/wiki/Corrupt-Barrens">Corrupt Barrens</a><br>
+            <a href="https://github.com/they-made-enderscape/enderscape/wiki/Magnia-Crags">Magnia Crags</a><br>
+            <a href="https://github.com/they-made-enderscape/enderscape/wiki/Veiled-Woodlands">Veiled Woodlands</a><br>
+            <a href="https://github.com/they-made-enderscape/enderscape/wiki/End-City">End City</a> (from trial spawners)
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
 
-#
+---
 
 Rubblemites are small hostile mobs found throughout most of the End. They attack by dashing at players, and protect themselves using their shell.
 
