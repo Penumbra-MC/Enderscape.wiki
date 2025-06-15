@@ -13,7 +13,7 @@
 
 Once a symbol of unity, End Cities now lay abandoned throughout the End. They are tall, towering structures, with branching stairways, arenas, and abandoned homes. Much of the loot is obtained through End Vaults, unlocked by fighting through waves of Endermites and Rubblemites from End Trial Spawners. End Vaults within End ships contain Elytra.
 
-End Cities generate at world surface in End Highlands, End Midlands, Magnia Crags, Veiled Woodlands, and Celestial Groves, at least 56 blocks above minimum world height.
+End Cities generate at world surface in [End Highlands](https://github.com/they-made-enderscape/enderscape/wiki/End-Highlands-&-Midlands), [End Midlands](https://github.com/they-made-enderscape/enderscape/wiki/End-Highlands-&-Midlands), [Magnia Crags](https://github.com/they-made-enderscape/enderscape/wiki/Magnia-Crags), [Veiled Woodlands](https://github.com/they-made-enderscape/enderscape/wiki/Veiled-Woodlands), and [Celestial Groves](https://github.com/they-made-enderscape/enderscape/wiki/Celestial-Grove), at least 56 blocks above minimum world height.
 
 ## Mobs
 
@@ -25,7 +25,7 @@ Natural hostile mob spawning is disabled within End Cities. Mobs spawn only from
 | Mob        | Spawn Weight |
 |------------|--------------|
 | Endermite  | 3⁄4          |
-| Rubblemite | 1⁄4          |
+| [Rubblemite](https://github.com/they-made-enderscape/enderscape/wiki/Rubblemite) | 1⁄4          |
 
 ## Loot
 
@@ -55,14 +55,14 @@ The vault in End ships always contain one Elytra.
 | Golden Apple                              | 1-2             | 2.5%            |
 | Enchanted Golden Apple                    | 1               | 0.25%           |
 | Music Disc (lunarbunten - glare)          | 1               | 6.0%            |
-| Mirror                                    | 1               | 6.0%            |
+| [Mirror](https://github.com/they-made-enderscape/enderscape/wiki/Mirror) | 1               | 6.0%            |
 | Spire Armor Trim                          | 1               | 6.0%            |
 | Crescent Banner Pattern                   | 1               | 4.0%            |
 | Stasis Armor Trim                         | 1               | 4.0%            |
 | Enchanted Book                            | 1               | 12.5%           |
-| Enchanted Book (Lightspeed)               | 1               | 2.5%            |
-| Enchanted Book (Bundling/Rebound)         | 1               | 2.5%            |
-| Enchanted Book (Transdimensional/Mending) | 1               | 1.0%            |
+| Enchanted Book ([Lightspeed](https://github.com/they-made-enderscape/enderscape/wiki/Lightspeed))               | 1               | 2.5%            |
+| Enchanted Book ([Bundling](https://github.com/they-made-enderscape/enderscape/wiki/Bundling)/[Rebound](https://github.com/they-made-enderscape/enderscape/wiki/Rebound))         | 1               | 2.5%            |
+| Enchanted Book ([Transdimensional](https://github.com/they-made-enderscape/enderscape/wiki/Transdimensional)/Mending) | 1               | 1.0%            |
 
 </details>
 
