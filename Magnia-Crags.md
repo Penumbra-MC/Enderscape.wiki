@@ -17,7 +17,7 @@ Veins of Magnia run along the surfaces and undersides of the Magnia Crags. Allur
 
 Chorus Plants and Chorus Sprouts appear less often than in End Highlands, while Dry End Growth is much more common.
 
-End Cities, End Gateways, and Large End Gateways can generate in this biome.
+[End Cities](https://github.com/they-made-enderscape/enderscape/wiki/End-City), End Gateways, and Large End Gateways can generate in this biome.
 
 ## Mobs
 
