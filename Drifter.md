@@ -111,7 +111,7 @@ Their wandering behavior leads to them to hovering around in specific areas for 
 
 ### Bouncing
 
-When a mob lands on a Drifter, they will bounce about 7 blocks into the air. This hurts the Drifter, dealing one damage point unless the mob is wearing boots enchanted with Feather Falling. Bouncing will also give the Drifter slight vertical momentum, allowing repeated bounces to gain height. If the mob is sneaking, vertical bounce momentum is be halved and the Drifter instead moves downwards, allowing for a _relatively_ safe descent.
+When a mob lands on a Drifter, they will bounce about 7 blocks into the air. This hurts the Drifter, dealing one damage point unless the mob is wearing boots enchanted with Feather Falling. Bouncing will also give the Drifter slight vertical momentum, allowing repeated bounces to gain height. If the mob is sneaking, vertical bounce momentum is halved and the Drifter will move downwards, allowing for a _relatively_ safe descent.
 
 Mobs gliding with Elytra gain 50% more horizontal speed and 33% more bounce height when landing on a Drifter.
 
