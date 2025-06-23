@@ -3,7 +3,7 @@
 - [Raw Shadoline](https://github.com/they-made-enderscape/enderscape/wiki/Raw-Shadoline) ⚠️
 - [Shadoline Ingot](https://github.com/they-made-enderscape/enderscape/wiki/Shadoline-Ingot) ⚠️
 - [Nebulite](https://github.com/they-made-enderscape/enderscape/wiki/Nebulite)
-- [Nebulite Shards](https://github.com/they-made-enderscape/enderscape/wiki/Nebulite-Shards) ⚠️
+- [Nebulite Shards](https://github.com/they-made-enderscape/enderscape/wiki/Nebulite-Shards)
 - [Rubble Chitin](https://github.com/they-made-enderscape/enderscape/wiki/Rubble-Chitin) ⚠️
 - [Stasis Armor Trim](https://github.com/they-made-enderscape/enderscape/wiki/Stasis-Armor-Trim) ⚠️
 - [End City Key](https://github.com/they-made-enderscape/enderscape/wiki/End-City-Key) ⚠️
