@@ -27,7 +27,7 @@
 
 #
 
-Nebulite is a mineral obtained by piecing together Nebulite Shards obtained from mining Nebulite Ore blocks or [End Vaults](https://github.com/they-made-enderscape/enderscape/wiki/End-City#Loot). It is required to craft [Drift Leggings](https://github.com/they-made-enderscape/enderscape/wiki/Drift-Leggings), and used as fuel for [Mirrors](https://github.com/they-made-enderscape/enderscape/wiki/Mirror) and [Magnia Attractors](https://github.com/they-made-enderscape/enderscape/wiki/Magnia-Attractor).
+Nebulite is a mineral obtained by piecing together [Nebulite Shards](https://github.com/they-made-enderscape/enderscape/wiki/Nebulite-Shards). It is required to craft [Drift Leggings](https://github.com/they-made-enderscape/enderscape/wiki/Drift-Leggings), and used as fuel for [Mirrors](https://github.com/they-made-enderscape/enderscape/wiki/Mirror) and [Magnia Attractors](https://github.com/they-made-enderscape/enderscape/wiki/Magnia-Attractor).
 
 ## Obtaining
 
