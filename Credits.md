@@ -57,8 +57,8 @@
 - Luke Bemish
 
 #### Localization
-- Julius
-- Konci
+- Julius (pt_br)
+- Konci (id_id)
 
 #### Special Thanks
 - Abysa
