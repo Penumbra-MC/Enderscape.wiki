@@ -22,6 +22,6 @@
 
 ### [Enchantments](https://github.com/they-made-enderscape/enderscape/wiki/Enchantments)
 
-### [Advancements](https://github.com/they-made-enderscape/enderscape/wiki/Advancements) ⚠️
+### [Advancements](https://github.com/they-made-enderscape/enderscape/wiki/Advancements)
 
 ## [Credits](https://github.com/they-made-enderscape/enderscape/wiki/Credits)
