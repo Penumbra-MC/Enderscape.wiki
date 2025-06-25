@@ -136,4 +136,4 @@ The vault in End ships always contain one Elytra.
 
 ## Trivia
 - Enderscape's End City overhaul began with developers decorating vanilla End Cities for fun, yet quickly grew into a full redesign.
-- The initial melody of _Grandeur_, played on tubular bell and guzheng, was later reused in _glare_, _bliss_, and _Respite_.
+- The melody of _Grandeur_ was later reused in _glare_, _bliss_, and _Respite_.
