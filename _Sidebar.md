@@ -16,7 +16,7 @@
 - [Rubblemite](https://github.com/they-made-enderscape/enderscape/wiki/Rubblemite)
 - [Rustle](https://github.com/they-made-enderscape/enderscape/wiki/Rustle)
 
-### [Blocks](https://github.com/they-made-enderscape/enderscape/wiki/Blocks) ⚠️
+### [Blocks](https://github.com/they-made-enderscape/enderscape/wiki/Blocks)
 
 ### [Items](https://github.com/they-made-enderscape/enderscape/wiki/Items)
 
