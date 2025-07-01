@@ -159,15 +159,15 @@ Drifters follow players holding Chorus Fruit or Flanger Berries. When bred, a Dr
   <tr>
     <td align="center" style="padding-right:10px; width:49%;">
       <img src="https://i.imgur.com/oigtNiD.png" height="300"><br>
-      <small>Modelling Error (March 2021)<br>by lunarbunten</small>
+      <small>Modelling error (March 2021)<br>by lunarbunten</small>
     </td>
     <td align="center" style="padding-right:10px; width:49%;">
       <img src="https://i.imgur.com/pLrDxCh.png" height="300"><br>
-      <small>Initial Concept (March 2021)<br>by lunarbunten</small>
+      <small>Initial concept (March 2021)<br>by lunarbunten</small>
     </td>
     <td align="center" style="padding-right:10px; width:49%;">
       <img src="https://i.imgur.com/hhZzPLU.png" height="300"><br>
-      <small>Drifter Artwork (June 2022)<br>by lunarbunten</small>
+      <small>Drifter artwork (June 2022)<br>by lunarbunten</small>
     </td>
   </tr>
 </table>
