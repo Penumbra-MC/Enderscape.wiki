@@ -80,11 +80,11 @@ Rustles can be bred using Murublight Shelves, after which they spawn a baby Rust
   <tr>
     <td align="center" style="padding-right:10px; width:49%;">
       <img src="https://i.imgur.com/QfCi7mF.png" height="300"><br>
-      <small>Veiled Woodlands Concept Art (March 2025)<br>by Konci</small>
+      <small>Veiled Woodlands concept art (March 2025)<br>by Konci</small>
     </td>
     <td align="center" style="padding-right:10px; width:49%;">
       <img src="https://i.imgur.com/pQHLQYZ.png" height="300"><br>
-      <small>Rustle Design Concept (March 2025)<br>by Konci</small>
+      <small>Rustle design concept (March 2025)<br>by Konci</small>
     </td>
   </tr>
 </table>
