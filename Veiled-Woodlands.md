@@ -78,6 +78,14 @@ Most of the Veiled Woodlands' surface is covered in silk-like growth. Wisp Growt
       <img src="https://cdn.modrinth.com/data/btCrWvHr/images/cc464b8e2ff99b7e30e4daa19d7f5a8cbe8ece5d.png" width="1280px">
     </td>
   </tr>
+  <tr>
+    <td align="center" style="padding-right:10px; width:49%;">
+      <img src="https://i.imgur.com/5oYwLOv.png" width="1280px">
+    </td>
+    <td align="center" style="padding-right:10px; width:49%;">
+      <img src="https://i.imgur.com/z2OC0Vu.png" width="1280px">
+    </td>
+  </tr>
 </table>
 
 #### Development
