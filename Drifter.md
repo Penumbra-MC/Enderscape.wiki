@@ -163,7 +163,7 @@ Drifters follow players holding Chorus Fruit or Flanger Berries. When bred, a Dr
     </td>
     <td align="center" style="padding-right:10px; width:49%;">
       <img src="https://i.imgur.com/pLrDxCh.png" height="300"><br>
-      <small>Initial "Jellydrift" Concept (March 2021)<br>by lunarbunten</small>
+      <small>Initial Concept (March 2021)<br>by lunarbunten</small>
     </td>
     <td align="center" style="padding-right:10px; width:49%;">
       <img src="https://i.imgur.com/hhZzPLU.png" height="300"><br>
