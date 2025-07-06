@@ -57,6 +57,8 @@
 - Luke Bemish
 
 #### Localization
+- Anrien (es_es)
+- Aigis (es_es)
 - Julius (pt_br)
 - Konci (id_id)
 
