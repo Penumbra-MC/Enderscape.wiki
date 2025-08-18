@@ -36,7 +36,7 @@
 - Konci
 - vye
 - marleyinbloom
-- FourTimesCold
+- Tetracold
 
 #### Promotional Artwork
 - lunarbunten
