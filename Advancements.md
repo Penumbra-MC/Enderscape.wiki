@@ -69,7 +69,7 @@
       <li>Small End Islands</li>
       <li><a href="https://github.com/they-made-enderscape/enderscape/wiki/Veiled-Woodlands">Veiled Woodlands</a></li>
       <li><a href="https://github.com/they-made-enderscape/enderscape/wiki/Magnia-Crags">Magnia Crags</a></li>
-      <li><a href="https://github.com/they-made-enderscape/enderscape/wiki/Celestial-Grove">Corrupt Grove</a></li>
+      <li><a href="https://github.com/they-made-enderscape/enderscape/wiki/Celestial-Grove">Celestial Grove</a></li>
       <li><a href="https://github.com/they-made-enderscape/enderscape/wiki/Corrupt-Barrens">Corrupt Barrens</a></li>
       <li>Void Depths</li>
       <li>Void Skies</li>
