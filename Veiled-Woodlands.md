@@ -29,8 +29,8 @@ Most of the Veiled Woodlands' surface is covered in silk-like growth. Wisp Growt
 
 | Mob       | Spawn Weight | Group Size |
 |-----------|--------------|------------|
-| Enderman  | 10⁄14        | 4–4        |
-| [Rubblemite](https://github.com/they-made-enderscape/enderscape/wiki/Rubblemite) | 4⁄14         | 2–3        |
+| Enderman  | 10⁄12        | 4–4        |
+| [Rubblemite](https://github.com/they-made-enderscape/enderscape/wiki/Rubblemite) | 2⁄12         | 2–3        |
 
 ## Music
 
