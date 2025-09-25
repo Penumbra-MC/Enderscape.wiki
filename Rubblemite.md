@@ -68,7 +68,7 @@ Rubblemites are small hostile mobs found throughout most of the End. They attack
 
 Rubblemites spawn in groups of 2-3 within End Highlands, End Midlands, [Magnia Fields](https://github.com/they-made-enderscape/enderscape/wiki/Magnia-Fields/), and [Veiled Woodlands](https://github.com/they-made-enderscape/enderscape/wiki/Veiled-Woodlands/). In [Corrupt Barrens](https://github.com/they-made-enderscape/enderscape/wiki/Corrupt-Barrens/), they spawn in groups of 1. 
 
-The material of their shell is randomly chosen based on the biome where the Rubblemite spawns. For example, Kurodite Rubblemites only appear in Corrupt Barrens, while End Stone and Veradite Rubblemites never spawn there.
+The material of their shell depends on the block the Rubblemite spawns on. Mirestone variants appear on Mirestone blocks, Dusk Purpur blocks, and Corrupt Overgrowth. Veradite and Kurodite variants appear on Veradite and Kurodite respectively.
 
 ## Drops
 
