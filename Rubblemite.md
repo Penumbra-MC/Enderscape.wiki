@@ -50,7 +50,7 @@
             <a href="https://github.com/they-made-enderscape/enderscape/wiki/End-Highlands-&-Midlands">End Highlands</a><br>
             <a href="https://github.com/they-made-enderscape/enderscape/wiki/End-Highlands-&-Midlands">End Midlands</a><br>
             <a href="https://github.com/they-made-enderscape/enderscape/wiki/Corrupt-Barrens">Corrupt Barrens</a><br>
-            <a href="https://github.com/they-made-enderscape/enderscape/wiki/Magnia-Crags">Magnia Crags</a><br>
+            <a href="https://github.com/they-made-enderscape/enderscape/wiki/Magnia-Fields">Magnia Fields</a><br>
             <a href="https://github.com/they-made-enderscape/enderscape/wiki/Veiled-Woodlands">Veiled Woodlands</a><br>
             <a href="https://github.com/they-made-enderscape/enderscape/wiki/End-City">End City</a> (from trial spawners)
           </td>
@@ -66,7 +66,7 @@ Rubblemites are small hostile mobs found throughout most of the End. They attack
 
 ## Spawning
 
-Rubblemites spawn in groups of 2-3 within End Highlands, End Midlands, [Magnia Crags](https://github.com/they-made-enderscape/enderscape/wiki/Magnia-Crags/), and [Veiled Woodlands](https://github.com/they-made-enderscape/enderscape/wiki/Veiled-Woodlands/). In [Corrupt Barrens](https://github.com/they-made-enderscape/enderscape/wiki/Corrupt-Barrens/), they spawn in groups of 1. 
+Rubblemites spawn in groups of 2-3 within End Highlands, End Midlands, [Magnia Fields](https://github.com/they-made-enderscape/enderscape/wiki/Magnia-Fields/), and [Veiled Woodlands](https://github.com/they-made-enderscape/enderscape/wiki/Veiled-Woodlands/). In [Corrupt Barrens](https://github.com/they-made-enderscape/enderscape/wiki/Corrupt-Barrens/), they spawn in groups of 1. 
 
 The material of their shell is randomly chosen based on the biome where the Rubblemite spawns. For example, Kurodite Rubblemites only appear in Corrupt Barrens, while End Stone and Veradite Rubblemites never spawn there.
 
