@@ -45,7 +45,7 @@ Most of the Veiled Woodlands' surface is covered in silk-like growth. Wisp Growt
   </thead>
   <tbody>
     <tr>
-      <td><strong>Default End, Magnia Crags, Veiled Woodlands</strong></td>
+      <td><strong>Default End, Magnia Fields, Veiled Woodlands</strong></td>
       <td>Desolation</td>
       <td style="text-align:center;"><a href="https://lunarbunten.bandcamp.com/album/enderscape-2"><em>Enderscape</em></a> No. 1</td>
       <td>1</td>
