@@ -11,9 +11,9 @@
 
 ## Description
 
-Magnia Crags are desolate biomes common throughout the End. The nebulae and stars in their skies are tinted green.
+Magnia Fields are desolate biomes common throughout the End. The nebulae and stars in their skies are tinted green.
 
-Veins of Magnia run along the surfaces and undersides of the Magnia Crags. Alluring Magnia appears on the surface, and Repulsive Magnia beneath. Arches of Alluring Magnia are often found, and occasional Magnia "towers" emerge from the surface, with stems of Repulsive Magnia leading to a bulb of Alluring Magnia surrounded by rings. Alluring Magnia Sprouts are found growing on Alluring Magnia, and Repulsive Magnia Sprouts on Repulsive Magnia.
+Veins of Magnia run along the surfaces and undersides of the Magnia Fields. Alluring Magnia appears on the surface, and Repulsive Magnia beneath. Arches of Alluring Magnia are often found, and occasional Magnia "towers" emerge from the surface, with stems of Repulsive Magnia leading to a bulb of Alluring Magnia surrounded by rings. Alluring Magnia Sprouts are found growing on Alluring Magnia, and Repulsive Magnia Sprouts on Repulsive Magnia.
 
 Chorus Plants and Chorus Sprouts appear less often than in [End Highlands](https://github.com/they-made-enderscape/enderscape/wiki/End-Highlands-&-Midlands), while Dry End Growth is much more common.
 
@@ -41,13 +41,13 @@ Chorus Plants and Chorus Sprouts appear less often than in [End Highlands](https
   </thead>
   <tbody>
     <tr>
-      <td><strong>Default End, Magnia Crags, Veiled Woodlands</strong></td>
+      <td><strong>Default End, Magnia Fields, Veiled Woodlands</strong></td>
       <td>Desolation</td>
       <td style="text-align:center;"><a href="https://lunarbunten.bandcamp.com/album/enderscape-2"><em>Enderscape</em></a> No. 1</td>
       <td>1</td>
     </tr>
     <tr>
-      <td><strong>Magnia Crags</strong></td>
+      <td><strong>Magnia Fields</strong></td>
       <td>Flutters</td>
       <td style="text-align:center;"><a href="https://lunarbunten.bandcamp.com/album/enderscape-2"><em>Enderscape</em></a> No. 2</td>
       <td>5</td>
@@ -62,4 +62,4 @@ Chorus Plants and Chorus Sprouts appear less often than in [End Highlands](https
 </table>
 
 ## Trivia
-- Magnia Crags were initially developed in 2023 but weren’t publicly available until version 1.0.0 in 2025.
+- Magnia Fields were initially developed in 2023 but weren’t publicly available until version 1.0.0 in 2025.
