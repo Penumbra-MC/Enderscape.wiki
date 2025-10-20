@@ -53,8 +53,9 @@
 - lunarbunten
 - vye
 
-#### NeoForge Port
-- Luke Bemish
+#### Porting
+- Luke Bemish (NeoForge)
+- Drex (1.21.10 assistance)
 
 #### Localization
 - Anrien (es_es)
