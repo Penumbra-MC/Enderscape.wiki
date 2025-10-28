@@ -3,7 +3,7 @@
     <td valign="top" style="padding-right: 40px;">
       <div align="center" style="padding-bottom: 8px;">
         <strong>Rustle</strong><br><br>
-        <img src="https://i.imgur.com/w9edACA.png" width="150">
+        <img src="https://i.imgur.com/1lD1Yqh.png" width="150">
       </div>
       <table>
         <tr>
