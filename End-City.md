@@ -13,7 +13,7 @@
 
 Once a symbol of unity, End Cities now lay abandoned throughout the End. They are tall, towering structures, with branching stairways, arenas, and abandoned homes. Much of the loot is obtained through End Vaults, unlocked by fighting through waves of Endermites and Rubblemites from End Trial Spawners. End Vaults within End ships contain Elytra.
 
-End Cities generate at world surface in [End Highlands](https://github.com/they-made-enderscape/enderscape/wiki/End-Highlands-&-Midlands), [End Midlands](https://github.com/they-made-enderscape/enderscape/wiki/End-Highlands-&-Midlands), [Magnia Crags](https://github.com/they-made-enderscape/enderscape/wiki/Magnia-Crags), [Veiled Woodlands](https://github.com/they-made-enderscape/enderscape/wiki/Veiled-Woodlands), and [Celestial Groves](https://github.com/they-made-enderscape/enderscape/wiki/Celestial-Grove), at least 56 blocks above minimum world height.
+End Cities generate at world surface in [End Highlands](https://github.com/they-made-enderscape/enderscape/wiki/End-Highlands-&-Midlands), [End Midlands](https://github.com/they-made-enderscape/enderscape/wiki/End-Highlands-&-Midlands), [Magnia Fields](https://github.com/they-made-enderscape/enderscape/wiki/Magnia-Fields), [Veiled Woodlands](https://github.com/they-made-enderscape/enderscape/wiki/Veiled-Woodlands), and [Celestial Groves](https://github.com/they-made-enderscape/enderscape/wiki/Celestial-Grove), at least 56 blocks above minimum world height.
 
 ## Mobs
 
