@@ -43,7 +43,7 @@
     <td valign="top">
       <div align="center" style="padding-bottom: 8px;">
         <strong>Driftlet</strong><br><br>
-        <img src="https://i.imgur.com/5pcBne7.png" width="150">
+        <img src="https://i.imgur.com/pUpiZns.png" width="150">
       </div>
       <table>
         <tr>
