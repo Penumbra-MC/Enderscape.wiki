@@ -3,7 +3,7 @@
     <td valign="top" style="padding-right: 40px;">
       <div align="center" style="padding-bottom: 8px;">
         <strong>Drifter</strong><br><br>
-        <img src="https://i.imgur.com/7oasYA5.png" width="300">
+        <img src="https://i.imgur.com/xLPwSdC.png" width="300">
       </div>
       <table>
         <tr>
