@@ -63,6 +63,7 @@
 - Aigis (es_es)
 - Julius (pt_br)
 - Konci (id_id)
+- Quilt1003 (zh_cn)
 
 #### Special Thanks
 - Abysa
