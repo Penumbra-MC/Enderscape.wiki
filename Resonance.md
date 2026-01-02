@@ -1,7 +1,7 @@
 <table>
   <tr>
     <td align="center" style="padding-bottom: 8px;">
-      <strong>Lightspeed</strong>
+      <strong>Resonance</strong>
     </td>
   </tr>
   <tr>
@@ -30,8 +30,8 @@
 
 #
 
-Lightspeed is an enchantment for [Mirrors](https://github.com/they-made-enderscape/enderscape/wiki/Mirror) that increases the distance the user can travel. [More details can be found on the Mirror page.](https://github.com/they-made-enderscape/enderscape/wiki/Mirror#Cost)
+Resonance is an enchantment for [Mirrors](https://github.com/they-made-enderscape/enderscape/wiki/Mirror) that increases the distance the user can travel. [More details can be found on the Mirror page.](https://github.com/they-made-enderscape/enderscape/wiki/Mirror#Cost)
 
 ## Obtaining
 
-Books enchanted with Lightspeed can be obtained in [End Cities](https://github.com/they-made-enderscape/enderscape/wiki/End-City).
+Books enchanted with Resonance can be obtained in [End Cities](https://github.com/they-made-enderscape/enderscape/wiki/End-City).
