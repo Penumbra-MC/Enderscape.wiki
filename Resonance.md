@@ -30,7 +30,7 @@
 
 #
 
-Resonance is an enchantment for Nebulite tools ([Mirror](https://github.com/they-made-enderscape/enderscape/wiki/Mirror), [Magnia Attractor](https://github.com/they-made-enderscape/enderscape/wiki/Magnia-Attractor), and [Dagger](https://github.com/they-made-enderscape/enderscape/wiki/Dagger)) that increases fuel efficiency in different ways unique to each tool. [More details can be found on the Mirror page.](https://github.com/they-made-enderscape/enderscape/wiki/Mirror#Cost)
+Resonance is an enchantment for Nebulite tools ([Mirror](https://github.com/they-made-enderscape/enderscape/wiki/Mirror), [Magnia Attractor](https://github.com/they-made-enderscape/enderscape/wiki/Magnia-Attractor), and [Dagger](https://github.com/they-made-enderscape/enderscape/wiki/Dagger)) that increases fuel efficiency in different ways unique to each tool.
 
 ## Usage
 
