@@ -100,10 +100,10 @@ If there's an issue, such as insufficient fuel or being in a different dimension
 
 The Mirror can receive the following enchantments:
 
-| Name            | Description                                                               | Max Level | Method | Weight |
-|-----------------|---------------------------------------------------------------------------|-----------|--------|--------|
-| Resonance      | Increases the distance you can travel.                                    | III       | Anvil  | 1      |
-| Transdimensional| Allows teleportation between dimensions with matching coordinate scales.  | I         | Anvil  | 1      |
+| Name            | Description                                                               | Max Level |
+|-----------------|---------------------------------------------------------------------------|-----------|
+| Resonance       | Enhances the fuel efficiency of Nebulite tools.                           | III       |
+| Transdimensional| Allows teleportation between dimensions with matching coordinate scales.  | I         |
 
 
 ## Advancements
