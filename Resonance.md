@@ -30,8 +30,8 @@
 
 #
 
-Resonance is an enchantment for [Mirrors](https://github.com/they-made-enderscape/enderscape/wiki/Mirror) that increases the distance the user can travel. [More details can be found on the Mirror page.](https://github.com/they-made-enderscape/enderscape/wiki/Mirror#Cost)
+Resonance is an enchantment for Nebulite tools ([Mirror](https://github.com/they-made-enderscape/enderscape/wiki/Mirror), [Magnia Attractor](https://github.com/they-made-enderscape/enderscape/wiki/Magnia-Attractor), and [Dagger](https://github.com/they-made-enderscape/enderscape/wiki/Dagger)) that increases fuel efficiency in different ways unique to each tool. [More details can be found on the Mirror page.](https://github.com/they-made-enderscape/enderscape/wiki/Mirror#Cost)
 
 ## Obtaining
 
-Books enchanted with Resonance can be obtained in [End Cities](https://github.com/they-made-enderscape/enderscape/wiki/End-City).
+Resonance can be obtained on Nebulite tools in the Enchanting Table. Books enchanted with Resonance can be obtained in [End Cities](https://github.com/they-made-enderscape/enderscape/wiki/End-City).
