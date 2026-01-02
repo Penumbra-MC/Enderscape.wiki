@@ -16,6 +16,7 @@
 - [Music Disc](https://github.com/they-made-enderscape/enderscape/wiki/Music-Disc) ⚠️
 
 #### Combat
+- [Dagger](https://github.com/they-made-enderscape/enderscape/wiki/Dagger) ⚠️
 - [Drift Leggings](https://github.com/they-made-enderscape/enderscape/wiki/Drift-Leggings)
 - [Rubble Shield](https://github.com/they-made-enderscape/enderscape/wiki/Rubble-Shield)
 
