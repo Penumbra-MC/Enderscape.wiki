@@ -40,11 +40,11 @@ Each teleport costs 1 unit of energy, plus one unit for every distance increment
 
 ### Magnia Attractor
 
-Magnia Attractors can pull up to 200 entities before consuming fuel. Each level of Resonance increases this threshold by 100, allowing up to 500 with Resonance III.
+Magnia Attractors can pull up to 200 entities before consuming fuel. Each level of Resonance increases this threshold by 100, allowing up to 500 entities pulled before consuming fuel with Resonance III.
 
 ### Dagger
 
-Daggers consume Nebulite fuel upon performing 4 stuns. Each level of Resonance increases this threshold by 2, allowing up to 10 with Resonance III.
+Daggers consume Nebulite fuel upon performing 4 stuns. Each level of Resonance increases this threshold by 2, allowing up to 10 stuns before consuming fuel with Resonance III.
 
 ## Obtaining
 
