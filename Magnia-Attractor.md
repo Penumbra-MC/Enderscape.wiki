@@ -74,9 +74,10 @@ When held, a fuel bar will appear above the crosshair. The full length represent
 
 A Magnia Attractor can receive the following enchantments:
 
-| Name            | Description                                                                                       | Max Level | Method | Weight |
-|-----------------|---------------------------------------------------------------------------------------------------|-----------|--------|--------|
-| Bundling        | Items picked up are automatically added to the first Bundle that already contains a matching item.| I         | Anvil  | 1      |
+| Name            | Description                                                                                       | Max Level |
+|-----------------|---------------------------------------------------------------------------------------------------|-----------|
+| Resonance       | Enhances the fuel efficiency of Nebulite tools.                                                   | III       |
+| Bundling        | Items picked up are automatically added to the first Bundle that already contains a matching item.| I         |
 
 ## Advancements
 
