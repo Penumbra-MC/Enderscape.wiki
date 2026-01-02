@@ -17,10 +17,10 @@
       <td>1</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/they-made-enderscape/enderscape/wiki/Lightspeed">Lightspeed</a></td>
-      <td>Increases the distance you can travel.</td>
+      <td><a href="https://github.com/they-made-enderscape/enderscape/wiki/Resonance">Resonance</a></td>
+      <td>Enhances the fuel efficiency of Nebulite tools.</td>
       <td>3</td>
-      <td>Mirror</td>
+      <td>Mirror, Magnia Attractor, Dagger</td>
       <td>1</td>
     </tr>
     <tr>
