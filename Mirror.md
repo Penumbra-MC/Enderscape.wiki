@@ -47,7 +47,7 @@ Mirrors require **Nebulite** as fuel. Left-clicking a Mirror with a Nebulite gem
 
 ### Cost
 
-Each teleport costs 1 unit of energy, plus one unit for every distance increment traveled from the linked Lodestone. The base increment is 500 blocks, increasing by 250 blocks per Lightspeed level, up to a maximum of 1250 blocks per unit with Lightspeed III.
+Each teleport costs 1 unit of energy, plus one unit for every distance increment traveled from the linked Lodestone. The base increment is 500 blocks, increasing by 250 blocks per Resonance level, up to a maximum of 1250 blocks per unit with Resonance III.
 
 Traveling between dimensions with Transdimensional always consumes the Mirror's maximum fuel capacity.
 
@@ -102,7 +102,7 @@ The Mirror can receive the following enchantments:
 
 | Name            | Description                                                               | Max Level | Method | Weight |
 |-----------------|---------------------------------------------------------------------------|-----------|--------|--------|
-| Lightspeed      | Increases the distance you can travel.                                    | III       | Anvil  | 1      |
+| Resonance      | Increases the distance you can travel.                                    | III       | Anvil  | 1      |
 | Transdimensional| Allows teleportation between dimensions with matching coordinate scales.  | I         | Anvil  | 1      |
 
 
