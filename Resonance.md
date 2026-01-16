@@ -21,7 +21,7 @@
         </tr>
         <tr>
           <td><strong>Identifier</strong></td>
-          <td><code>lightspeed</code></td>
+          <td><code>resonance</code></td>
         </tr>
       </table>
     </td>
