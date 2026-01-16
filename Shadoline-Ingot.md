@@ -2,7 +2,7 @@
   <tr>
     <td align="center" style="padding-bottom: 8px;">
       <strong>Shadoline Ingot</strong><br><br>
-      <img src="https://imgur.com/a/omBRK4k.png" width="128" />
+      <img src="https://imgur.com/a/omBRK4k" width="128" />
     </td>
   </tr>
   <tr>
