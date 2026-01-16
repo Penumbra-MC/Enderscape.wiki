@@ -40,7 +40,7 @@ Mirrors are tools used for teleporting to [Lodestones](https://minecraft.wiki/w/
 | Item   | Structure  | Container | Quantity | Chance |
 |--------|------------|-----------|----------|--------|
 | Mirror | Stronghold | Chest     | 1        | 18.0%  |
-| Mirror | End City   | End Vault | 1        | 6.0%   |
+| Mirror | End City   | End Vault | 1        | 10.0%   |
 
 ## Usage
 
