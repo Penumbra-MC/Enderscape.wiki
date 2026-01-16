@@ -2,7 +2,7 @@
   <tr>
     <td align="center" style="padding-bottom: 8px;">
       <strong>Shadoline Ingot</strong><br><br>
-      <img src="https://imgur.com/a/omBRK4k" width="128" />
+      <img src="https://imgur.com/a/omBRK4k.png" width="128" />
     </td>
   </tr>
   <tr>
@@ -35,7 +35,7 @@ Shadoline Ingots are a mineral obtained by smelting [Raw Shadoline](https://gith
 
 ![Recipe](https://imgur.com/a/EAMD067.png)
 
-![Recipe](https://imgur.com/a/tRFquM2.png)
+![Recipe](https://i.imgur.com/9yfAp3h.png)
 
 ### Smelting
 
