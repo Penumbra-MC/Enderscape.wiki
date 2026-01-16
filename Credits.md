@@ -29,6 +29,7 @@
 - Ninni
 - Konci
 - Evergreene
+- YourLocalOtto
 - ArathainFarqoe
 
 #### Concept Artwork
@@ -59,8 +60,9 @@
 - Drex (1.21.10 assistance)
 
 #### Localization
-- Anrien (es_es)
 - Aigis (es_es)
+- Anrien (es_es)
+- AstardGrimoire (ru_ru)
 - Julius (pt_br)
 - Konci (id_id)
 - Quilt1003 (zh_cn)
