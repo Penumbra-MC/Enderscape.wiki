@@ -10,7 +10,7 @@
       <table>
         <tr>
           <td><strong><a href="https://minecraft.wiki/w/Rarity" target="_blank" rel="noopener noreferrer">Rarity tier</a></strong></td>
-          <td>Epic</td>
+          <td>Rare</td>
         </tr>
         <tr>
           <td><strong><a href="https://minecraft.wiki/w/Renewable_resource" target="_blank" rel="noopener noreferrer">Renewable</a></strong></td>
@@ -31,15 +31,16 @@
 
 #
 
-Mirrors are tools used for teleporting to [Lodestones](https://minecraft.wiki/w/Lodestone). They use [Nebulite](https://github.com/they-made-enderscape/enderscape/wiki/Nebulite) for fuel, and are obtained from vaults in [End Cities](https://github.com/they-made-enderscape/enderscape/wiki/End-City).
+Mirrors are tools used for teleporting to [Lodestones](https://minecraft.wiki/w/Lodestone). They use [Nebulite](https://github.com/they-made-enderscape/enderscape/wiki/Nebulite) for fuel, and are obtained from Stronghold library chests and vaults in [End Cities](https://github.com/they-made-enderscape/enderscape/wiki/End-City).
 
 ## Obtaining
 
 ### Generated Loot
 
-| Item   | Structure | Container | Quantity | Chance |
-|--------|-----------|-----------|----------|--------|
-| Mirror | End City  | End Vault | 1        | 6.0%   |
+| Item   | Structure  | Container | Quantity | Chance |
+|--------|------------|-----------|----------|--------|
+| Mirror | Stronghold | Chest     | 1        | 18.0%  |
+| Mirror | End City   | End Vault | 1        | 6.0%   |
 
 ## Usage
 
