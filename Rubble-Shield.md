@@ -80,5 +80,11 @@ Two damaged Rubble Shields of the same variant can be combined through [crafting
 
 Rubble Shields can also be repaired in an [anvil](https://minecraft.wiki/w/Anvil) by adding Rubble Chitin, with each item restoring 25% of the shield’s maximum durability, rounded down. Two Rubble Shields of the same variant can also be combined in an anvil. Both methods using the anvil preserve the shield’s [enchantments](https://minecraft.wiki/w/Enchantment).
 
+## Advancements
+
+| Icon                | Name                | Actual Requirements   |
+|---------------------|---------------------|-----------------------|
+| <img src="https://i.imgur.com/jDoquPm.png" width="32"/> | Not Today, Maybe Another | While shielding yourself, jump in a direction to dash. |
+
 ## Trivia
 - Rubble Shields had early iterations dating back to 2020 but were never publicly implemented until redesigned in 2025.
