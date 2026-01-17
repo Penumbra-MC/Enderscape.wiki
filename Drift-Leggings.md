@@ -55,6 +55,6 @@ Drift Leggings can also be repaired in an [anvil](https://minecraft.wiki/w/Anvil
 
 ## Advancements
 
-| Name                | Actual Requirements                    |
-|---------------------|----------------------------------------|
-| Otherworldly Drip   | Have Drift Leggings in your inventory. |
+| Icon                | Name                | Actual Requirements                    |
+|---------------------|---------------------|----------------------------------------|
+<img src="https://i.imgur.com/T7nBv8f.png" width="32"/>| Otherworldly Drip   | Have Drift Leggings in your inventory. |
