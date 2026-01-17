@@ -1,7 +1,8 @@
 #### Ingredients
 - [Drift Jelly Bottle](https://github.com/they-made-enderscape/enderscape/wiki/Drift-Jelly-Bottle) ⚠️
 - [Raw Shadoline](https://github.com/they-made-enderscape/enderscape/wiki/Raw-Shadoline) ⚠️
-- [Shadoline Ingot](https://github.com/they-made-enderscape/enderscape/wiki/Shadoline-Ingot) ⚠️
+- [Shadoline Ingot](https://github.com/they-made-enderscape/enderscape/wiki/Shadoline-Ingot)
+- [Shadoline Nugget](https://github.com/they-made-enderscape/enderscape/wiki/Shadoline-Nugget)
 - [Nebulite](https://github.com/they-made-enderscape/enderscape/wiki/Nebulite)
 - [Nebulite Shards](https://github.com/they-made-enderscape/enderscape/wiki/Nebulite-Shards)
 - [Rubble Chitin](https://github.com/they-made-enderscape/enderscape/wiki/Rubble-Chitin) ⚠️
