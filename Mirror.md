@@ -109,11 +109,11 @@ The Mirror can receive the following enchantments:
 
 ## Advancements
 
-| Name                       | Actual Requirements                                                               |
-|----------------------------|-----------------------------------------------------------------------------------|
-| Through the Looking Glass  | Teleport with a Mirror.                                                           |
-| Not Quite Long Distance    | Use a Mirror to teleport a horizontal distance of 2000 blocks or more.            |
-| A Link Between Worlds      | Teleport to a different dimension using a Mirror.                                 |
+| Icon   | Name                       | Actual Requirements                                                               |
+|--------|----------------------------|-----------------------------------------------------------------------------------|
+<img src="https://i.imgur.com/TzePZMi.png" width="32"/> | Through the Looking Glass  | Teleport with a Mirror. |
+<img src="https://i.imgur.com/TzePZMi.png" width="32"/> | Not Quite Long Distance    | Use a Mirror to teleport a horizontal distance of 2000 blocks or more. |
+<img src="https://i.imgur.com/TzePZMi.png" width="32"/> | A Link Between Worlds      | Teleport to a different dimension using a Mirror. |
 
 ## Trivia
 - The Mirror was originally inspired by the Magic Mirror from _The Legend of Zelda: A Link to the Past_, an item that lets the player instantly travel between the Light World and Dark World.
