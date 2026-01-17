@@ -39,6 +39,6 @@ Using an end city key on an [End Vault](https://github.com/they-made-enderscape/
 
 ## Advancements
 
-| Name                | Actual Requirements   |
-|---------------------|-----------------------|
-| Lifting the Lockdown   | Unlock an End Vault with an End City Key. |
+| Icon                | Name                | Actual Requirements   |
+|---------------------|---------------------|-----------------------|
+| <img src="https://i.imgur.com/9uFlWNX.png" width="32"/> | Lifting the Lockdown   | Unlock an End Vault with an End City Key. |
