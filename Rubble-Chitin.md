@@ -31,7 +31,7 @@ Rubble Chitin is a material used to craft [Rubble Shields](https://github.com/th
 
 ## Obtaining
 
-Rubble Chitin can be obtained by killing [Rubblemite](https://github.com/they-made-enderscape/enderscape/wiki/Rubblemite)
+Rubble Chitin can be obtained by killing [Rubblemite](https://github.com/they-made-enderscape/enderscape/wiki/Rubblemite).
 
 ## Usage
 
