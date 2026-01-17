@@ -13,6 +13,22 @@
           <td>Common</td>
         </tr>
         <tr>
+          <td><strong><a href="https://minecraft.wiki/w/Food_mechanics#Consumption_time" target="_blank" rel="noopener noreferrer">Consumption time</a></strong></td>
+          <td>40 game ticks (2 seconds)</td>
+        </tr>
+        <tr>
+          <td><strong><a href="https://minecraft.wiki/w/Food_mechanics#Hunger" target="_blank" rel="noopener noreferrer">Hunger</a></strong></td>
+          <td>6 (🍗🍗🍗)</td>
+        </tr>
+        <tr>
+          <td><strong><a href="https://minecraft.wiki/w/Food_mechanics#Saturation" target="_blank" rel="noopener noreferrer">Saturation</a></strong></td>
+          <td>2.4 (🍗🍗)</td>
+        </tr>
+        <tr>
+          <td><strong><a href="https://minecraft.wiki/w/Status_effect" target="_blank" rel="noopener noreferrer">Status effect</a></strong></td>
+          <td>Grants Low Gravity for 20 seconds</td>
+        </tr>
+        <tr>
           <td><strong><a href="https://minecraft.wiki/w/Renewable_resource" target="_blank" rel="noopener noreferrer">Renewable</a></strong></td>
           <td>Yes</td>
         </tr>
