@@ -27,7 +27,7 @@
 
 #
 
-Shadoline Ingots are a mineral obtained by smelting [Raw Shadoline](https://github.com/they-made-enderscape/enderscape/wiki/Raw-Shadoline), or [Shadoline Ore](https://github.com/they-made-enderscape/enderscape/wiki/Shadoline-Ore). It is required to craft [Shadoline Armor](https://github.com/they-made-enderscape/enderscape/wiki/Shadoline-Armor), [Rubble Shields](https://github.com/they-made-enderscape/enderscape/wiki/Rubble-Shield), and [Magnia Attractors](https://github.com/they-made-enderscape/enderscape/wiki/Magnia-Attractor).
+Shadoline Ingots are a material obtained by smelting [Raw Shadoline](https://github.com/they-made-enderscape/enderscape/wiki/Raw-Shadoline), or [Shadoline Ore](https://github.com/they-made-enderscape/enderscape/wiki/Shadoline-Ore). It is required to craft [Shadoline Blocks](https://github.com/they-made-enderscape/enderscape/wiki/Shadoline), [Shadoline Armor](https://github.com/they-made-enderscape/enderscape/wiki/Shadoline-Armor), [Rubble Shields](https://github.com/they-made-enderscape/enderscape/wiki/Rubble-Shield), and [Magnia Attractors](https://github.com/they-made-enderscape/enderscape/wiki/Magnia-Attractor).
 
 ## Obtaining
 
