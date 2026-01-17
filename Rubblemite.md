@@ -74,7 +74,7 @@ The material of their shell depends on the block the Rubblemite spawns on. Mires
 
 ### On Death
 
-Rubblemites drop 5 experience points, 0-1 of their shell material, and have a 25% chance to drop Rubble Chitin.
+Rubblemites drop 5 experience points, 0-1 of their shell material, and have a 25% chance to drop [Rubble Chitin](https://github.com/they-made-enderscape/enderscape/wiki/Rubble-Chitin).
 
 ## Behavior
 
