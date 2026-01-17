@@ -59,4 +59,4 @@ Nebulite can be used to select powers from a [beacon](https://minecraft.wiki/w/B
 
 | Name                | Actual Requirements   |
 |---------------------|-----------------------|
-| Nebulous Activity   | Craft a Nebulite gem. |
+| <img src="https://i.imgur.com/XpN74ZM.png" width="16"/> Nebulous Activity   | Craft a Nebulite gem. |
