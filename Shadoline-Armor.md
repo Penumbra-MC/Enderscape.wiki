@@ -1,145 +1,90 @@
 <table>
   <tr>
-    <td align="center" style="padding-bottom: 8px;">
-      <strong>Shadoline Helmet</strong><br><br>
-      <img src="https://i.imgur.com/PrfuDsz.png" width="128" />
+    <td align="center" colspan="2" style="padding-bottom: 8px;">
+      <strong>Shadoline Armor</strong>
     </td>
   </tr>
   <tr>
-    <td>
+    <td valign="top" style="padding: 8px;">
       <table>
         <tr>
-          <td><strong><a href="https://minecraft.wiki/w/Rarity" target="_blank" rel="noopener noreferrer">Rarity tier</a></strong></td>
-          <td>Common</td>
+          <td align="center">
+            <strong>Shadoline Helmet</strong><br><br>
+            <img src="https://i.imgur.com/PrfuDsz.png" width="128" />
+          </td>
         </tr>
-        <tr>
-          <td><strong><a href="https://minecraft.wiki/w/Durability" target="_blank" rel="noopener noreferrer">Durability</a></strong></td>
-          <td>275</td>
-        </tr>
-        <tr>
-          <td><strong><a href="https://minecraft.wiki/w/Armor" target="_blank" rel="noopener noreferrer">Armor</a></strong></td>
-          <td>2</td>
-        </tr>
-        <tr>
-          <td><strong>Stealth</a></strong></td>
-          <td>15%</td>
-        </tr>
-        <tr>
-          <td><strong><a href="https://minecraft.wiki/w/Renewable_resource" target="_blank" rel="noopener noreferrer">Renewable</a></strong></td>
-          <td>No</td>
-        </tr>
-        <tr>
-          <td><strong>Stackable</strong></td>
-          <td>No</td>
-        </tr>
+        <tr><td>
+          <table>
+            <tr><td><strong>Rarity tier</strong></td><td>Common</td></tr>
+            <tr><td><strong>Durability</strong></td><td>275</td></tr>
+            <tr><td><strong>Armor</strong></td><td>2</td></tr>
+            <tr><td><strong>Stealth</strong></td><td>15%</td></tr>
+            <tr><td><strong>Renewable</strong></td><td>No</td></tr>
+            <tr><td><strong>Stackable</strong></td><td>No</td></tr>
+          </table>
+        </td></tr>
       </table>
     </td>
-  </tr>
-<tr>
-    <td align="center" style="padding-bottom: 8px;">
-      <strong>Shadoline Chestplate</strong><br><br>
-      <img src="https://i.imgur.com/A0XvAOC.png" width="128" />
-    </td>
-  </tr>
-  <tr>
-    <td>
+    <td valign="top" style="padding: 8px;">
       <table>
         <tr>
-          <td><strong><a href="https://minecraft.wiki/w/Rarity" target="_blank" rel="noopener noreferrer">Rarity tier</a></strong></td>
-          <td>Common</td>
+          <td align="center">
+            <strong>Shadoline Chestplate</strong><br><br>
+            <img src="https://i.imgur.com/A0XvAOC.png" width="128" />
+          </td>
         </tr>
-        <tr>
-          <td><strong><a href="https://minecraft.wiki/w/Durability" target="_blank" rel="noopener noreferrer">Durability</a></strong></td>
-          <td>400</td>
-        </tr>
-        <tr>
-          <td><strong><a href="https://minecraft.wiki/w/Armor" target="_blank" rel="noopener noreferrer">Armor</a></strong></td>
-          <td>6</td>
-        </tr>
-        <tr>
-          <td><strong>Stealth</a></strong></td>
-          <td>20%</td>
-        </tr>
-        <tr>
-          <td><strong><a href="https://minecraft.wiki/w/Renewable_resource" target="_blank" rel="noopener noreferrer">Renewable</a></strong></td>
-          <td>No</td>
-        </tr>
-        <tr>
-          <td><strong>Stackable</strong></td>
-          <td>No</td>
-        </tr>
+        <tr><td>
+          <table>
+            <tr><td><strong>Rarity tier</strong></td><td>Common</td></tr>
+            <tr><td><strong>Durability</strong></td><td>400</td></tr>
+            <tr><td><strong>Armor</strong></td><td>6</td></tr>
+            <tr><td><strong>Stealth</strong></td><td>20%</td></tr>
+            <tr><td><strong>Renewable</strong></td><td>No</td></tr>
+            <tr><td><strong>Stackable</strong></td><td>No</td></tr>
+          </table>
+        </td></tr>
       </table>
     </td>
   </tr>
   <tr>
-    <td align="center" style="padding-bottom: 8px;">
-      <strong>Shadoline Leggings</strong><br><br>
-      <img src="https://i.imgur.com/rLsa2Bh.png" width="128" />
-    </td>
-  </tr>
-  <tr>
-    <td>
+    <td valign="top" style="padding: 8px;">
       <table>
         <tr>
-          <td><strong><a href="https://minecraft.wiki/w/Rarity" target="_blank" rel="noopener noreferrer">Rarity tier</a></strong></td>
-          <td>Common</td>
+          <td align="center">
+            <strong>Shadoline Leggings</strong><br><br>
+            <img src="https://i.imgur.com/rLsa2Bh.png" width="128" />
+          </td>
         </tr>
-        <tr>
-          <td><strong><a href="https://minecraft.wiki/w/Durability" target="_blank" rel="noopener noreferrer">Durability</a></strong></td>
-          <td>375</td>
-        </tr>
-        <tr>
-          <td><strong><a href="https://minecraft.wiki/w/Armor" target="_blank" rel="noopener noreferrer">Armor</a></strong></td>
-          <td>5</td>
-        </tr>
-        <tr>
-          <td><strong>Stealth</a></strong></td>
-          <td>20%</td>
-        </tr>
-        <tr>
-          <td><strong><a href="https://minecraft.wiki/w/Renewable_resource" target="_blank" rel="noopener noreferrer">Renewable</a></strong></td>
-          <td>No</td>
-        </tr>
-        <tr>
-          <td><strong>Stackable</strong></td>
-          <td>No</td>
-        </tr>
+        <tr><td>
+          <table>
+            <tr><td><strong>Rarity tier</strong></td><td>Common</td></tr>
+            <tr><td><strong>Durability</strong></td><td>375</td></tr>
+            <tr><td><strong>Armor</strong></td><td>5</td></tr>
+            <tr><td><strong>Stealth</strong></td><td>20%</td></tr>
+            <tr><td><strong>Renewable</strong></td><td>No</td></tr>
+            <tr><td><strong>Stackable</strong></td><td>No</td></tr>
+          </table>
+        </td></tr>
       </table>
     </td>
-  </tr>
-  <tr>
-    <td align="center" style="padding-bottom: 8px;">
-      <strong>Shadoline Boots</strong><br><br>
-      <img src="https://i.imgur.com/bJEgo3K.png" width="128" />
-    </td>
-  </tr>
-  <tr>
-    <td>
+    <td valign="top" style="padding: 8px;">
       <table>
         <tr>
-          <td><strong><a href="https://minecraft.wiki/w/Rarity" target="_blank" rel="noopener noreferrer">Rarity tier</a></strong></td>
-          <td>Common</td>
+          <td align="center">
+            <strong>Shadoline Boots</strong><br><br>
+            <img src="https://i.imgur.com/bJEgo3K.png" width="128" />
+          </td>
         </tr>
-        <tr>
-          <td><strong><a href="https://minecraft.wiki/w/Durability" target="_blank" rel="noopener noreferrer">Durability</a></strong></td>
-          <td>325</td>
-        </tr>
-        <tr>
-          <td><strong><a href="https://minecraft.wiki/w/Armor" target="_blank" rel="noopener noreferrer">Armor</a></strong></td>
-          <td>2</td>
-        </tr>
-        <tr>
-          <td><strong>Stealth</a></strong></td>
-          <td>15%</td>
-        </tr>
-        <tr>
-          <td><strong><a href="https://minecraft.wiki/w/Renewable_resource" target="_blank" rel="noopener noreferrer">Renewable</a></strong></td>
-          <td>No</td>
-        </tr>
-        <tr>
-          <td><strong>Stackable</strong></td>
-          <td>No</td>
-        </tr>
+        <tr><td>
+          <table>
+            <tr><td><strong>Rarity tier</strong></td><td>Common</td></tr>
+            <tr><td><strong>Durability</strong></td><td>325</td></tr>
+            <tr><td><strong>Armor</strong></td><td>2</td></tr>
+            <tr><td><strong>Stealth</strong></td><td>15%</td></tr>
+            <tr><td><strong>Renewable</strong></td><td>No</td></tr>
+            <tr><td><strong>Stackable</strong></td><td>No</td></tr>
+          </table>
+        </td></tr>
       </table>
     </td>
   </tr>
