@@ -35,7 +35,7 @@
 
 ## Usage
 
-Using an end city key on an [End Vault](https://github.com/they-made-enderscape/enderscape/wiki/End-Vault) unlocks it, causing it to eject items and the end city key to be consumed. Vaults can only be unlocked once per [player](https://minecraft.wiki/w/Player), unless more than 128 players open it, which causes the first player on the list to be forgotten after all subsequent players open it.
+Using an end city key on an [End Vault](https://github.com/they-made-enderscape/enderscape/wiki/End-Vault) unlocks it, causing it to eject items and the end city key to be consumed. End Vaults can only be unlocked once per [player](https://minecraft.wiki/w/Player), unless more than 128 players open it, which causes the first player on the list to be forgotten after all subsequent players open it.
 
 ## Advancements
 
