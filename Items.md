@@ -5,7 +5,7 @@
 - [Shadoline Nugget](https://github.com/they-made-enderscape/enderscape/wiki/Shadoline-Nugget)
 - [Nebulite](https://github.com/they-made-enderscape/enderscape/wiki/Nebulite)
 - [Nebulite Shards](https://github.com/they-made-enderscape/enderscape/wiki/Nebulite-Shards)
-- [Rubble Chitin](https://github.com/they-made-enderscape/enderscape/wiki/Rubble-Chitin) ⚠️
+- [Rubble Chitin](https://github.com/they-made-enderscape/enderscape/wiki/Rubble-Chitin)
 - [Stasis Armor Trim](https://github.com/they-made-enderscape/enderscape/wiki/Stasis-Armor-Trim) ⚠️
 - [End City Key](https://github.com/they-made-enderscape/enderscape/wiki/End-City-Key) ⚠️
 - [Crescent Banner Pattern](https://github.com/they-made-enderscape/enderscape/wiki/Crescent-Banner-Pattern) ⚠️
