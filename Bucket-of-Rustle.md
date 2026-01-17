@@ -41,6 +41,6 @@ When the player spawns in a rustle with a bucket of rustle from the [Creative in
 
 ## Advancements
 
-| Name                | Actual Requirements   |
-|---------------------|-----------------------|
-|<img src="https://i.imgur.com/qVRhVNf.png" width="16"/> The Rustle Hustle   | Collect a Rustle in a Bucket. |
+| Icon               | Name                | Actual Requirements   |
+|--------------------|---------------------|-----------------------|
+|<img src="https://i.imgur.com/qVRhVNf.png" width="32"/> | The Rustle Hustle   | Collect a Rustle in a Bucket. |
