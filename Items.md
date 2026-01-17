@@ -20,6 +20,7 @@
 - [Dagger](https://github.com/they-made-enderscape/enderscape/wiki/Dagger) ⚠️
 - [Drift Leggings](https://github.com/they-made-enderscape/enderscape/wiki/Drift-Leggings)
 - [Rubble Shield](https://github.com/they-made-enderscape/enderscape/wiki/Rubble-Shield)
+- [Shadoline Armor](https://github.com/they-made-enderscape/enderscape/wiki/Shadoline-Armor)
 
 #### Foods and Drinks
 - [Chorus Cake Roll](https://github.com/they-made-enderscape/enderscape/wiki/Chorus-Cake-Roll) ⚠️
