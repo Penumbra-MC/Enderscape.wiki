@@ -150,6 +150,9 @@ Drifters follow players holding Chorus Fruit or Flanger Berries. When bred, a Dr
       <img src="https://i.imgur.com/GXXMmf4.png" width="1280px"><br>
       <small>Multiple Drifters floating together</small>
     </td>
+    <td align="center" style="padding-right: 10px; width:49%;">
+    <img src="https://i.imgur.com/wNfJe7l.png" width="1280px"/><br>
+    <small>Drifter leaking jelly</small><br>
   </tr>
 </table>
 
