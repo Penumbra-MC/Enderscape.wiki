@@ -23,6 +23,6 @@
 - [Shadoline Armor](https://github.com/they-made-enderscape/enderscape/wiki/Shadoline-Armor)
 
 #### Foods and Drinks
-- [Chorus Cake Roll](https://github.com/they-made-enderscape/enderscape/wiki/Chorus-Cake-Roll) ⚠️
+- [Chorus Cake Roll](https://github.com/they-made-enderscape/enderscape/wiki/Chorus-Cake-Roll)
 - [Drift Jelly Bottle](https://github.com/they-made-enderscape/enderscape/wiki/Drift-Jelly-Bottle)
-- [Flanger Berry](https://github.com/they-made-enderscape/enderscape/wiki/Flanger-Berry) ⚠️
+- [Flanger Berry](https://github.com/they-made-enderscape/enderscape/wiki/Flanger-Berry)
