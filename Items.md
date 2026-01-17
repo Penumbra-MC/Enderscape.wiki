@@ -14,10 +14,10 @@
 - [Bucket of Rustle](https://github.com/they-made-enderscape/enderscape/wiki/Bucket-of-Rustle)
 - [Magnia Attractor](https://github.com/they-made-enderscape/enderscape/wiki/Magnia-Attractor)
 - [Mirror](https://github.com/they-made-enderscape/enderscape/wiki/Mirror)
-- [Music Disc](https://github.com/they-made-enderscape/enderscape/wiki/Music-Disc)
+- [Music Disc](https://github.com/they-made-enderscape/enderscape/wiki/Music-Disc) ⚠️
 
 #### Combat
-- [Dagger](https://github.com/they-made-enderscape/enderscape/wiki/Dagger) ⚠️
+- [Dagger](https://github.com/they-made-enderscape/enderscape/wiki/Dagger)
 - [Drift Leggings](https://github.com/they-made-enderscape/enderscape/wiki/Drift-Leggings)
 - [Rubble Shield](https://github.com/they-made-enderscape/enderscape/wiki/Rubble-Shield)
 - [Shadoline Armor](https://github.com/they-made-enderscape/enderscape/wiki/Shadoline-Armor)
