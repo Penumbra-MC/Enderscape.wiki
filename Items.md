@@ -7,11 +7,11 @@
 - [Nebulite Shards](https://github.com/they-made-enderscape/enderscape/wiki/Nebulite-Shards)
 - [Rubble Chitin](https://github.com/they-made-enderscape/enderscape/wiki/Rubble-Chitin)
 - [Stasis Armor Trim](https://github.com/they-made-enderscape/enderscape/wiki/Stasis-Armor-Trim) ⚠️
-- [End City Key](https://github.com/they-made-enderscape/enderscape/wiki/End-City-Key) ⚠️
+- [End City Key](https://github.com/they-made-enderscape/enderscape/wiki/End-City-Key)
 - [Crescent Banner Pattern](https://github.com/they-made-enderscape/enderscape/wiki/Crescent-Banner-Pattern) ⚠️
 
 #### Tools and Utilities
-- [Bucket of Rustle](https://github.com/they-made-enderscape/enderscape/wiki/Bucket-of-Rustle) ⚠️
+- [Bucket of Rustle](https://github.com/they-made-enderscape/enderscape/wiki/Bucket-of-Rustle)
 - [Magnia Attractor](https://github.com/they-made-enderscape/enderscape/wiki/Magnia-Attractor)
 - [Mirror](https://github.com/they-made-enderscape/enderscape/wiki/Mirror)
 - [Music Disc](https://github.com/they-made-enderscape/enderscape/wiki/Music-Disc) ⚠️
