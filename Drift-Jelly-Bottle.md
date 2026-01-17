@@ -57,9 +57,11 @@ To drink a drift jelly bottle, press and hold 'use' while it is selected in the 
 Drift jelly bottles can be drunk even with a full hunger bar. Drinking a drift jelly bottle takes 25% longer than eating other food - 2 seconds - and has a unique sound.
 
 ### Crafting ingredient
+![Recipe](https://i.imgur.com/SfMvUMJ.png)
+
 ![Recipe](https://i.imgur.com/CbuVEPo.png)
 
-![Recipe](https://i.imgur.com/SfMvUMJ.png)
+![Recipe](https://i.imgur.com/oxUbsA5.png)
 
 # Gallery
 #### Screenshots
