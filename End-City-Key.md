@@ -30,7 +30,7 @@
 
 | Item   | Structure  | Container | Quantity | Chance |
 |--------|------------|-----------|----------|--------|
-| End City Key | End City | End Trial Spawner | 1        | 50.0%  |
+| End City Key | End City | [End Trial Spawner](https://github.com/they-made-enderscape/enderscape/wiki/End-Trial-Spawner) | 1        | 50.0%  |
 
 
 ## Usage
