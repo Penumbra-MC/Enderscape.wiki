@@ -62,11 +62,12 @@ Drift jelly bottles can be drunk even with a full hunger bar. Drinking a drift j
 ![Recipe](https://i.imgur.com/SfMvUMJ.png)
 
 # Gallery
+#### Screenshots
 <table>
   <tr>
-    <td align="center" style="padding-bottom: 8px;">
-    <strong>Drifter leaking jelly<strong><br><br>
-    <img src="https://i.imgur.com/wNfJe7l.png" width="480"/>
+    <td align="center" style="padding-right: 10px; width:49%;">
+    <img src="https://i.imgur.com/wNfJe7l.png" width="480px"/><br>
+    <small>Drifter leaking jelly</small><br>
   </tr>
 </table>
 
