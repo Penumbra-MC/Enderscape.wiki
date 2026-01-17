@@ -26,7 +26,7 @@
         </tr>
         <tr>
           <td><strong><a href="https://minecraft.wiki/w/Status_effect" target="_blank" rel="noopener noreferrer">Status effect</a></strong></td>
-          <td>Grants Low Gravity for 20 seconds</td>
+          <td>Grants <strong><a href="https://github.com/they-made-enderscape/enderscape/wiki/Low-Gravity" target="_blank" rel="noopener noreferrer">Low Gravity</a></strong> for 20 seconds</td>
         </tr>
         <tr>
           <td><strong><a href="https://minecraft.wiki/w/Renewable_resource" target="_blank" rel="noopener noreferrer">Renewable</a></strong></td>
