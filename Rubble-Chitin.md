@@ -14,7 +14,7 @@
         </tr>
         <tr>
           <td><strong><a href="https://minecraft.wiki/w/Renewable_resource" target="_blank" rel="noopener noreferrer">Renewable</a></strong></td>
-          <td>No</td>
+          <td>Yes</td>
         </tr>
         <tr>
           <td><strong>Stackable</strong></td>
