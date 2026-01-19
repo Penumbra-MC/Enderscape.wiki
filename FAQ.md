@@ -62,12 +62,13 @@ Nothing from this list has an ETA. We'll work on something when we think it'll b
 - Additional major structure
 - Additional Shadoline building blocks
 - Additional hostile mobs
+- Additional features in Corrupt Barrens
+- Void liquid
 - Magnia Radio (at least 3 or 5 music tracks per dimension on release)
 ### Possible plans
 - Additional biomes (Not abundant in life, unlike Celestial Grove, Corrupt Barrens, Veiled Woodlands)
 - Additional biomes in Void Depths
 - Additional enderman-like mobs
-- Additional features in Corrupt Barrens
 - Additional nebulite-fueled tools
 - Additional structures
 - Additional uses for Rustle
@@ -79,7 +80,6 @@ Nothing from this list has an ETA. We'll work on something when we think it'll b
 - Renewable Magnia
 - Renewable Nebulite
 - Void fire
-- Void liquid
 ### Unlikely to happen
 - Nebulite fueled armor set
 - Shadoline toolset (like Copper, Iron, Diamond, etc.)
