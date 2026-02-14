@@ -28,8 +28,10 @@
 - lunarbunten
 - Ninni
 - Konci
+- vye
 - Evergreene
 - YourLocalOtto
+- sierra
 - ArathainFarqoe
 
 #### Concept Artwork
