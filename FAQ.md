@@ -64,6 +64,7 @@ Nothing from this list has an ETA. We'll work on something when we think it'll b
 - Additional hostile mobs
 - Additional features in Corrupt Barrens
 - Void liquid
+- Void fire
 - Magnia Radio (at least 3 or 5 music tracks per dimension on release)
 ### Possible plans
 - Additional biomes (Not abundant in life, unlike Celestial Grove, Corrupt Barrens, Veiled Woodlands)
@@ -79,7 +80,6 @@ Nothing from this list has an ETA. We'll work on something when we think it'll b
 - Overgrown and cracked variants of End Stone Bricks, Mirestone Bricks, etc.
 - Renewable Magnia
 - Renewable Nebulite
-- Void fire
 ### Unlikely to happen
 - Nebulite fueled armor set
 - Shadoline toolset (like Copper, Iron, Diamond, etc.)
