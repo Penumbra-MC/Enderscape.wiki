@@ -58,15 +58,19 @@ Enderscape's world generation can be disabled during world creation, but this is
 
 Nothing from this list has an ETA. We'll work on something when we think it'll be fun, and release it when it's ready. Thank you for supporting Enderscape.
 
+### Next major update
+- Additional hostile mob
+- Additional features in Corrupt Barrens
+- Void liquid
+- Void fire
+- Overgrown and cracked variants of End Stone Bricks and Mirestone Bricks
+- more...?
 ### Future plans
 - Center Island overhaul
 - Ender Dragon fight update
 - Additional major structure
 - Additional Shadoline building blocks
 - Additional hostile mobs
-- Additional features in Corrupt Barrens
-- Void liquid
-- Void fire
 - Magnia Radio (at least 3 or 5 music tracks per dimension on release)
 ### Possible plans
 - Additional biomes (Not abundant in life, unlike Celestial Grove, Corrupt Barrens, Veiled Woodlands)
@@ -79,7 +83,6 @@ Nothing from this list has an ETA. We'll work on something when we think it'll b
 - End City variants
 - End progression redesign
 - Method of respawning in the End
-- Overgrown and cracked variants of End Stone Bricks, Mirestone Bricks, etc.
 - Renewable Magnia
 - Renewable Nebulite
 ### Unlikely to happen
