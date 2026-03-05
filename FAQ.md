@@ -20,6 +20,8 @@ We have no intentions of porting Enderscape to 1.20.
 
 ## How is compatibility?
 
+Enderscape currently crashes when using Waystones. [Feature Recycler](https://modrinth.com/mod/feature-recycler) may help you if you are playing on 1.21.1.
+
 ### Building Blocks
 
 Potentially conflicting blocks that Enderscape adds:
