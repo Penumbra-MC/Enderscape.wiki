@@ -64,7 +64,9 @@ Nothing from this list has an ETA. We'll work on something when we think it'll b
 - Void liquid
 - Void fire
 - Overgrown and cracked variants of End Stone Bricks and Mirestone Bricks
-- more...?
+- Improved night vision effects
+- Combining nebulite tools in anvil (except Mirror)
+- more ...?
 ### Future plans
 - Center Island overhaul
 - Ender Dragon fight update
