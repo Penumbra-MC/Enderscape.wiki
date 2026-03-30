@@ -61,11 +61,14 @@ Nothing from this list has an ETA. We'll work on something when we think it'll b
 ### Next major update
 - Additional hostile mob
 - Additional features in Corrupt Barrens
-- Void liquid
-- Void fire
+- Void Lachryma fluid
+- Void Fire
+- Void damage system
+- Purification, Corruption, Void Resistance effects
+- Updated Flanger Berries (now Puruberries)
 - Overgrown and cracked variants of End Stone Bricks and Mirestone Bricks
-- Improved night vision effects
-- Combining nebulite tools in anvil (except Mirror)
+- Improved Night Vision effects
+- Combining Nebulite tools in anvil (except Mirror)
 - more ...?
 ### Future plans
 - Center Island overhaul
@@ -73,18 +76,18 @@ Nothing from this list has an ETA. We'll work on something when we think it'll b
 - Additional major structure
 - Additional Shadoline building blocks
 - Additional hostile mobs
+- Additional enderman-like mobs
+- Celestial Grove update
+- Method of respawning in the End
+- Additional uses for Rustle
 - Magnia Radio (at least 3 or 5 music tracks per dimension on release)
 ### Possible plans
 - Additional biomes (Not abundant in life, unlike Celestial Grove, Corrupt Barrens, Veiled Woodlands)
 - Additional biomes in Void Depths
-- Additional enderman-like mobs
 - Additional nebulite-fueled tools
 - Additional structures
-- Additional uses for Rustle
-- Celestial Grove update
 - End City variants
 - End progression redesign
-- Method of respawning in the End
 - Renewable Magnia
 - Renewable Nebulite
 ### Unlikely to happen
