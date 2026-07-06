@@ -59,8 +59,8 @@ Enderscape's world generation can be disabled during world creation, but this is
 Nothing from this list has an ETA. We'll work on something when we think it'll be fun, and release it when it's ready. Thank you for supporting Enderscape.
 
 ### Next major update
-- Additional hostile mob
 - Additional features in Corrupt Barrens
+- End Haven structure (End-only respawn point)
 - Void Lachryma fluid
 - Void Fire
 - Void damage system
@@ -69,7 +69,6 @@ Nothing from this list has an ETA. We'll work on something when we think it'll b
 - Overgrown and cracked variants of End Stone Bricks and Mirestone Bricks
 - Improved Night Vision effects
 - Combining Nebulite tools in anvil (except Mirror)
-- more ...?
 ### Future plans
 - Center Island overhaul
 - Ender Dragon fight update
