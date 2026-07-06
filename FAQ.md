@@ -67,6 +67,8 @@ Nothing from this list has an ETA. We'll work on something when we think it'll b
 - Void damage system
 - Purification, Corruption, Void Resistance effects
 - Updated Flanger Berries (now Puruberries)
+- Mirror dying mechanic
+- "Fallen Star" painting
 - Overgrown and cracked variants of End Stone Bricks and Mirestone Bricks
 - Improved Night Vision effects
 - Combining Nebulite tools in anvil (except Mirror)
