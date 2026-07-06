@@ -60,6 +60,7 @@ Nothing from this list has an ETA. We'll work on something when we think it'll b
 
 ### Next major update
 - Additional features in Corrupt Barrens
+- Additional use for Rustle
 - End Haven structure (End-only respawn point)
 - Void Lachryma fluid
 - Void Fire
@@ -77,8 +78,6 @@ Nothing from this list has an ETA. We'll work on something when we think it'll b
 - Additional hostile mobs
 - Additional enderman-like mobs
 - Celestial Grove update
-- Method of respawning in the End
-- Additional uses for Rustle
 - Magnia Radio (at least 3 or 5 music tracks per dimension on release)
 ### Possible plans
 - Additional biomes (Not abundant in life, unlike Celestial Grove, Corrupt Barrens, Veiled Woodlands)
