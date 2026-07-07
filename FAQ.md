@@ -4,17 +4,23 @@ Commonly asked questions regarding Enderscape. If you feel something is missing 
 
 ## When is the next update?
 
-When it's done. We are working on new additions and have further plans, but promising how and when they'll release doesn't feel quite right...
+Before August. It will be releasing for 26.1 on Fabric. Release plans for later versions are currently undecided. It will not be coming to 1.21.1 or NeoForge.
 
 ## Where is Enderscape for NeoForge?
 
-Enderscape currently only has one active programmer, so developing updates on multiple versions for Fabric alongside a NeoForge version is unfeasible. Previous NeoForge releases have been done by volunteer developers, and this is unlikely to change.
+Enderscape is not officially developed on NeoForge. Enderscape currently only has one active programmer, so developing updates on multiple versions for Fabric alongside a NeoForge version is unfeasible. Previous NeoForge releases have been done by volunteer developers, and this is unlikely to ever change.
+
+## Why isn't Enderscape updated for 1.21.1?
+
+Enderscape was ported from an unfinished 1.19.4 branch to 1.21.3 in November of 2024. Porting to 1.21.1 was never in consideration, as lunarbunten aims to support and play their mods on the latest version however possible. 
+
+Furthermore, developing on 1.21.1 concurrently would be entirely unfeasible as our code would have to be readjusted many times to accommodate Minecraft's older codebase.
+
+We have no intentions of updating Enderscape on 1.21.1.
 
 ## Why isn't Enderscape on 1.20?
 
-Enderscape was ported from an unfinished 1.19.4 branch to 1.21.3 in November of 2024. Porting to 1.20 was never in consideration, as lunarbunten aims to support and play their mods on the latest version however possible. 
-
-Furthermore, developing on 1.20 concurrently would be entirely unfeasible as our code would have to be readjusted many times to accommodate Minecraft's older codebase. Features such as Trial Spawners and Vaults from 1.21 became very important to Enderscape as well.
+Every reason above alongside features such as Trial Spawners and Vaults from 1.21 not being present in 1.20.
 
 We have no intentions of porting Enderscape to 1.20.
 
