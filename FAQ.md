@@ -2,10 +2,6 @@
 
 Commonly asked questions regarding Enderscape. If you feel something is missing that should be here, please open an issue.
 
-## When is the next update?
-
-Before August. It will be releasing for 26.1 on Fabric. Release plans for later versions are currently undecided. It will not be coming to 1.21.1 or NeoForge.
-
 ## Where is Enderscape for NeoForge?
 
 Enderscape is not officially developed for NeoForge.
@@ -66,20 +62,6 @@ Enderscape's world generation can be disabled during world creation, but this is
 
 Nothing from this list has an ETA. We'll work on something when we think it'll be fun, and release it when it's ready. Thank you for supporting Enderscape.
 
-### Next major update
-- Additional features in Corrupt Barrens
-- Additional use for Rustle
-- End Haven structure (End-only respawn point)
-- Void Lachryma fluid
-- Void Fire
-- Void damage system
-- Purification, Corruption, Void Resistance effects
-- Updated Flanger Berries (now Puruberries)
-- Mirror dying mechanic
-- "Fallen Star" painting
-- Overgrown and cracked variants of End Stone Bricks and Mirestone Bricks
-- Improved Night Vision effects
-- Combining Nebulite tools in anvil (except Mirror)
 ### Future plans
 - Center Island overhaul
 - Ender Dragon fight update
