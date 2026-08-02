@@ -8,6 +8,7 @@
 #### Programming
 - lunarbunten
 - Orcinus
+- Patbox
 - vye
 - Ninni
 - ArathainFarqoe
@@ -58,6 +59,7 @@
 - vye
 
 #### Porting
+- Patbox
 - Luke Bemish (NeoForge)
 - Drex (1.21.10 assistance)
 
@@ -77,6 +79,7 @@
 - ishland
 - Lyof
 - marleyinbloom
+- Patbox
 - paulevs
 - Ramixin
 - Rebel459
