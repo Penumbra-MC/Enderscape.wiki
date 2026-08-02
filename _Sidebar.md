@@ -24,4 +24,6 @@
 
 ### [Advancements](https://github.com/they-made-enderscape/enderscape/wiki/Advancements)
 
+### [FAQ](https://github.com/they-made-enderscape/enderscape/wiki/FAQ)
+
 ## [Credits](https://github.com/they-made-enderscape/enderscape/wiki/Credits)
