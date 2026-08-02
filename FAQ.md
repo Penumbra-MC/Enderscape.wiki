@@ -61,6 +61,8 @@ Enderscape's world generation can be disabled during world creation, but this is
 Nothing from this list has an ETA. We'll work on something when we think it'll be fun, and release it when it's ready. Thank you for supporting Enderscape.
 
 ### Future plans
+- Additional biomes (Not abundant in life, unlike Celestial Grove, Corrupt Barrens, Veiled Woodlands)
+- Additional biomes in Void Depths
 - Center Island overhaul
 - Ender Dragon fight update
 - Additional major structure
@@ -70,8 +72,6 @@ Nothing from this list has an ETA. We'll work on something when we think it'll b
 - Celestial Grove update
 - Magnia Radio (at least 3 or 5 music tracks per dimension on release)
 ### Possible plans
-- Additional biomes (Not abundant in life, unlike Celestial Grove, Corrupt Barrens, Veiled Woodlands)
-- Additional biomes in Void Depths
 - Additional nebulite-fueled tools
 - Additional structures
 - End City variants
