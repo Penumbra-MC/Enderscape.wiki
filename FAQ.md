@@ -6,7 +6,7 @@ Commonly asked questions regarding Enderscape. If you feel something is missing 
 
 Enderscape is not officially developed for NeoForge.
 
-Enderscape currently only has one active programmer, so developing updates on multiple versions for Fabric alongside a NeoForge version is unfeasible. Previous NeoForge releases have been done by volunteer developers, and this is unlikely to ever change.
+Enderscape currently only has one active programmer, so developing updates on multiple versions for Fabric alongside a NeoForge version is unfeasible. Previous NeoForge releases have been done by volunteer developers, and we no longer desire to support NeoForge.
 
 ## Why isn't Enderscape updated for 1.21.1?
 
